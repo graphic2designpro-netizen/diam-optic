@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="fr-SN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daltonisme : comprendre la vision des couleurs | DIAM OPTIC</title>
+    <meta name="description" content="Comprenez les principales notions liées au daltonisme et découvrez un test informatif de perception des couleurs. Ce test ne remplace pas un examen professionnel.">
+    <link rel="canonical" href="https://diamoptic.com/daltonisme.html">
+    <meta name="robots" content="index,follow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_SN">
+    <meta property="og:site_name" content="DIAM OPTIC">
+    <meta property="og:title" content="Daltonisme : comprendre la vision des couleurs | DIAM OPTIC">
+    <meta property="og:description" content="Comprenez les principales notions liées au daltonisme et découvrez un test informatif de perception des couleurs. Ce test ne remplace pas un examen professionnel.">
+    <meta property="og:url" content="https://diamoptic.com/daltonisme.html">
+    <meta property="og:image" content="https://diamoptic.com/image/logo-diam-optic.png">
+    <meta property="og:image:alt" content="Logo DIAM OPTIC">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Daltonisme : comprendre la vision des couleurs | DIAM OPTIC">
+    <meta name="twitter:description" content="Comprenez les principales notions liées au daltonisme et découvrez un test informatif de perception des couleurs. Ce test ne remplace pas un examen professionnel.">
+    <link rel="icon" type="image/png" href="image/favicon-diam-optic.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://diamoptic.com/daltonisme.html#webpage",
+          "url": "https://diamoptic.com/daltonisme.html",
+          "name": "Daltonisme : comprendre la vision des couleurs | DIAM OPTIC",
+          "description": "Comprenez les principales notions liées au daltonisme et découvrez un test informatif de perception des couleurs. Ce test ne remplace pas un examen professionnel.",
+          "inLanguage": "fr-SN",
+          "isPartOf": {
+            "@id": "https://diamoptic.com/#website"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Daltonisme et perception des couleurs"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://diamoptic.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Daltonisme",
+              "item": "https://diamoptic.com/daltonisme.html"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="bootstrap-4.5.0-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: #07182d;
+            color: #ffffff;
+        }
+
+        .dalto-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            min-height: 560px;
+            display: flex;
+            align-items: center;
+            padding: 300px 0 150px;
+            background:
+                radial-gradient(circle at 80% 30%, rgba(48, 104, 151, .22), transparent 35%),
+                linear-gradient(135deg, #07182d, #102c49);
+        }
+
+        .dalto-hero::before {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            content: "";
+            background: linear-gradient(90deg, rgba(7, 24, 45, .90) 0%, rgba(7, 24, 45, .70) 48%, rgba(7, 24, 45, .20) 100%);
+            pointer-events: none;
+        }
+
+        .dalto-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .dalto-label {
+            color: #c9a66b;
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .dalto-hero h1 {
+            font-size: clamp(38px, 5vw, 62px);
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+
+        .dalto-hero h1 span {
+            color: #d6b477;
+        }
+
+        .dalto-intro {
+            max-width: 620px;
+            color: #c6d0dc;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .dalto-image {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            display: block;
+            height: 100%;
+            max-width: none;
+            margin: 0;
+            object-fit: cover;
+            object-position: center 54%;
+        }
+
+        .dalto-info {
+            padding: 90px 0;
+            background: #0b2038;
+        }
+
+        .dalto-info h2 {
+            font-size: 30px;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+
+        .dalto-info h2 span {
+            color: #d6b477;
+        }
+
+        .dalto-info p {
+            color: #c6d0dc;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .dalto-card {
+            height: 100%;
+            padding: 32px;
+            border: 1px solid rgba(255, 255, 255, .13);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, .045);
+            backdrop-filter: blur(12px);
+        }
+
+        .dalto-card h3 {
+            color: #ffffff;
+            font-size: 19px;
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
+
+        .dalto-card h3 span {
+            color: #d6b477;
+        }
+
+        .dalto-cta {
+            padding: 85px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #102c49, #07182d);
+        }
+
+        .dalto-cta h2 {
+            font-size: 34px;
+            font-weight: 300;
+            margin-bottom: 18px;
+        }
+
+        .dalto-cta h2 span {
+            color: #d6b477;
+        }
+
+        .dalto-cta p {
+            color: #c6d0dc;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .dalto-button {
+            display: inline-block;
+            padding: 16px 38px;
+            border: 1px solid #c9a66b;
+            border-radius: 50px;
+            color: #ffffff;
+            text-decoration: none !important;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            background: linear-gradient(120deg, #173d69, #06152b);
+            box-shadow: 0 0 18px rgba(42, 145, 255, .3);
+            transition: .3s ease;
+        }
+
+        .dalto-button:hover {
+            color: #ffffff;
+            background: #204d78;
+            box-shadow: 0 0 25px rgba(42, 145, 255, .55);
+            transform: translateY(-3px);
+        }
+
+        .dalto-note {
+            margin: 22px auto 0;
+            max-width: 650px;
+            font-size: 11px !important;
+            color: #91a2b5 !important;
+        }
+
+        @media (max-width: 767px) {
+            .dalto-hero {
+                padding: 65px 0;
+                text-align: center;
+            }
+
+            .dalto-label {
+                font-weight: 600;
+            }
+
+            .dalto-hero h1 {
+                color: #ffffff;
+                font-weight: 700;
+            }
+
+            .dalto-intro {
+                color: #eef3f8;
+                font-weight: 600;
+            }
+
+            .dalto-hero::before {
+                background: linear-gradient(180deg, rgba(7, 24, 45, .72), rgba(7, 24, 45, .58) 50%, rgba(7, 24, 45, .78));
+            }
+
+            .dalto-image {
+                object-position: center;
+            }
+
+            .dalto-info {
+                padding: 65px 0;
+            }
+
+            .dalto-cta h2 {
+                font-size: 27px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/site-buttons.css">
+</head>
+
+<body>
+
+<header>
+    <div class="d-block d-sm-block d-md-block d-lg-none d-xl-none">
+        <div class="mu" style="--hue: 78.58093004893483">
+            <input class="mu__toggle" id="mu-toggle" type="checkbox">
+            <label class="mu__toggle-label" for="mu-toggle"></label>
+            <label class="mu__toggle-label mu__toggle-label--closer" for="mu-toggle">
+                <svg class="mu__icon" preserveAspectRatio="xMinYMin" viewBox="0 0 24 24">
+                    <path d="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z"></path>
+                </svg>
+                <svg class="mu__icon" preserveAspectRatio="xMinYMin" viewBox="0 0 24 24">
+                    <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"></path>
+                </svg>
+            </label>
+            <ul class="mu__content">
+                <li class="mu__item" style="--x: 29; --y: 17;"><a class="mu__link" href="index.html">Accueil</a></li>
+                <li class="mu__item" style="--x: 40; --y: 30;"><a class="mu__link" href="collections.html">Nos collections</a></li>
+                <li class="mu__item" style="--x: 73; --y: 33;"><a class="mu__link" href="daltonisme.html">Daltonisme</a></li>
+                <li class="mu__item" style="--x: 67; --y: 62;"><a class="mu__link" href="apropos.html">À propos</a></li>
+                <li class="mu__item" style="--x: 50; --y: 80;"><a class="mu__link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container-fluid menulunette d-none d-sm-none d-md-none d-lg-block d-xl-block">
+        <div class="row teal borderYtoX">
+            <a class="navbar-brand" href="index.html">
+                <img src="image/logo-diam-optic.png" class="logo" alt="DIAM OPTIC">
+            </a>
+            <nav class="navbar navbar-expand-lg ml-auto" aria-label="Navigation principale">
+                <div class="collapse navbar-collapse ml-auto" id="navbarNav">
+                    <ul id="menu-deroulant">
+                        <li><a class="menu text-capitalize" href="index.html">Accueil</a></li>
+                        <li><a class="menu text-capitalize" href="collections.html">Nos collections</a></li>
+                        <li><a class="menu text-capitalize" href="daltonisme.html">Daltonisme</a></li>
+                        <li><a class="menu text-capitalize" href="apropos.html">À propos</a></li>
+                        <li><a class="menu text-capitalize" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+</header>
+
+    <section class="dalto-hero">
+        <img
+            src="image/colored-eye-1639459.jpg"
+            alt="Illustration de l'œil et de la perception des couleurs"
+            class="dalto-image">
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="dalto-label">DIAM OPTIC · Santé visuelle</div>
+
+                    <h1>
+                        Comprendre le<br>
+                        <span>daltonisme</span>
+                    </h1>
+
+                    <p class="dalto-intro">
+                        Le daltonisme, également appelé dyschromatopsie,
+                        est une particularité de la vision qui affecte
+                        la perception et la distinction de certaines couleurs.
+                        Découvrez comment fonctionne cette perception
+                        et explorez notre test indicatif.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dalto-info">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h2>Comment les personnes daltoniennes <span>voient-elles ?</span></h2>
+
+                    <p>
+                        La rétine, située au fond de l'œil, contient des cellules
+                        spécialisées appelées cônes. Elles participent à la
+                        perception des couleurs.
+                    </p>
+
+                    <p>
+                        Il existe trois types de cônes, sensibles principalement
+                        au rouge, au vert et au bleu. Lorsqu'un type de cône
+                        présente une déficience, certaines couleurs peuvent
+                        devenir difficiles à distinguer.
+                    </p>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="dalto-card">
+                        <h3>Quelles sont les <span>causes ?</span></h3>
+
+                        <p>
+                            Le daltonisme est généralement d'origine génétique.
+                            Il est lié au fonctionnement des cellules
+                            photoréceptrices de la rétine.
+                        </p>
+
+                        <p>
+                            Selon le type de déficience, la perception de
+                            certaines nuances, notamment entre le rouge
+                            et le vert, peut être différente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dalto-cta">
+        <div class="container">
+            <h2>Testez votre perception <span>des couleurs</span></h2>
+
+            <p>
+                Découvrez notre test indicatif et observez votre capacité
+                à distinguer certaines couleurs.
+            </p>
+
+            <a href="test.html" class="dalto-button">
+                COMMENCER LE TEST
+            </a>
+
+            <p class="dalto-note">
+                Ce test est uniquement informatif. Il ne constitue pas
+                un diagnostic médical et ne remplace pas un examen
+                réalisé par un professionnel de la santé visuelle.
+            </p>
+        </div>
+    </section>
+    <footer class="footer-diam">
+
+    <div class="footer-diam-container">
+
+        <div class="footer-diam-grid">
+
+            <!-- CARTE 1 : IDENTITÉ DIAM OPTIC -->
+            <div class="footer-diam-card footer-diam-brand">
+
+                <img
+                    src="image/logo-diam-optic.png"
+                    alt="Logo Diam Optic"
+                    class="footer-diam-logo"
+                >
+
+                <span class="footer-diam-eyebrow">
+                    VOTRE CONFORT VISUEL
+                </span>
+
+                <h2>Chaque regard mérite le meilleur de la vision.</h2>
+
+                <p>
+                    Découvrez notre univers optique et bénéficiez
+                    d'un accompagnement adapté à vos besoins.
+                </p>
+
+                <a href="contact.html" class="footer-diam-button">
+                    Nous contacter
+                </a>
+
+            </div>
+
+
+            <!-- CARTE 2 : NAVIGATION -->
+            <div class="footer-diam-card">
+
+                <span class="footer-diam-number">01</span>
+
+                <h3>Navigation</h3>
+
+                <ul class="footer-diam-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collections.html#lunettes-vue">Lunettes de vue</a></li>
+                    <li><a href="collections.html#lunettes-soleil">Lunettes de soleil</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- CARTE 3 : CONTACT -->
+            <div class="footer-diam-card footer-diam-contact">
+
+                <span class="footer-diam-number">02</span>
+
+                <h3>Nous joindre</h3>
+
+                <div class="footer-diam-info">
+
+                    <div class="footer-diam-info-item">
+                        <i class="far fa-envelope"></i>
+                        <div>
+                            <span>E-mail</span>
+                            <a href="mailto:contact@diamoptic.com">
+                                contact@diamoptic.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-diam-info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <span>WhatsApp</span>
+                            <a href="https://wa.me/221778639897"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                +221 77 863 98 97
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-diam-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span>Adresse</span>
+                            <p>N° 245, Dakar, Sénégal</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARTE 4 : SUIVEZ-NOUS -->
+            <div class="footer-diam-card footer-diam-social">
+
+                <span class="footer-diam-number">03</span>
+
+                <h3>Restons connectés</h3>
+
+                <p>
+                    Retrouvez notre univers et nos nouveautés
+                    sur nos réseaux sociaux.
+                </p>
+
+                <div class="footer-diam-social-links">
+
+                    <a href="https://www.instagram.com/diamoptic/?hl=en"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram Diam Optic">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/DiamOptic/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook Diam Optic">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/221778639897"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp Diam Optic">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+                <div class="footer-diam-hours">
+                    <span>HORAIRES</span>
+                    <p>Lundi – Samedi : 8 h – 23 h</p>
+                    <p>Dimanche : Fermé</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BAS DU FOOTER -->
+        <div class="footer-diam-bottom">
+
+            <p>
+                © 2026 DIAM OPTIC — Tous droits réservés.
+            </p>
+
+            <a href="contact.html">Besoin d'aide ?</a>
+
+        </div>
+
+    </div>
+
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const menu = document.querySelector(".menulunette");
+
+    if (!menu) return;
+
+    let dernierScroll = window.scrollY;
+
+    window.addEventListener("scroll", function () {
+        const scrollActuel = window.scrollY;
+
+        if (scrollActuel <= 80) {
+            menu.classList.remove("menu-cache");
+        } else if (scrollActuel > dernierScroll + 6) {
+            menu.classList.add("menu-cache");
+        } else if (scrollActuel < dernierScroll - 6) {
+            menu.classList.remove("menu-cache");
+        }
+
+        dernierScroll = scrollActuel;
+    }, { passive: true });
+});
+</script>
+
+</body>
+</html>

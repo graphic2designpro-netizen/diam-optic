@@ -1,0 +1,1178 @@
+
+/* ==========================================================
+   DIAM OPTIC — PAGE CONTACT
+   DESIGN : FROSTED GLASS / GLASSMORPHISM
+   Bleu marine - Bleu glacier - Or
+========================================================== */
+
+
+/* ==========================================================
+   1. VARIABLES ET FOND GÉNÉRAL
+========================================================== */
+
+.contact-page {
+    --contact-navy: #0b2340;
+    --contact-navy-light: #153b60;
+    --contact-blue: #8fd1ff;
+    --contact-gold: #c2a269;
+    --contact-text: #102b47;
+    --contact-muted: #74879a;
+
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    color: var(--contact-text);
+    font-family: 'Montserrat', sans-serif;
+
+    background:
+        radial-gradient(
+            circle at 12% 18%,
+            rgba(188, 222, 244, .42),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 90% 55%,
+            rgba(203, 228, 244, .42),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f4f7 0%,
+            #e8eff4 50%,
+            #f6f8f9 100%
+        );
+}
+
+
+/* Neutralisation des anciens styles globaux */
+
+main.contact-page {
+    display: block !important;
+
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    margin: 0 !important;
+    padding: 0 0 65px !important;
+
+    overflow: visible !important;
+    scroll-snap-type: none !important;
+
+    position: relative;
+}
+
+
+/* Typographie */
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3,
+.contact-page p,
+.contact-page a,
+.contact-page button,
+.contact-page input,
+.contact-page select,
+.contact-page textarea,
+.contact-page label {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+    letter-spacing: -.5px;
+}
+
+
+/* ==========================================================
+   2. BANDEAU PRINCIPAL
+========================================================== */
+
+.contact-page .contact-hero {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    min-height: 390px;
+
+    margin: 32px 0 0 !important;
+    padding: 80px 8%;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(104, 181, 232, .30),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 65% 100%,
+            rgba(75, 137, 190, .18),
+            transparent 38%
+        ),
+        linear-gradient(
+            120deg,
+            #071b30,
+            #123859 65%,
+            #0b2948
+        );
+
+    border-radius: 0;
+}
+
+
+.contact-page .contact-hero-content {
+    position: relative;
+    z-index: 2;
+
+    max-width: 720px;
+}
+
+.contact-page .contact-eyebrow {
+    display: inline-block;
+
+    margin-bottom: 17px;
+
+    color: var(--contact-gold);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contact-page .contact-hero h1 {
+    margin: 0 0 20px;
+
+    color: #fff;
+
+    font-size: clamp(37px, 5vw, 62px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.contact-page .contact-hero p {
+    max-width: 570px;
+
+    margin: 0 0 30px;
+
+    color: rgba(238, 246, 253, .85);
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================================
+   3. BOUTONS EN VERRE BRILLANT
+========================================================== */
+
+.contact-page .contact-hero-button,
+.contact-page .contact-submit-button {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 55px;
+    padding: 14px 32px;
+
+    overflow: hidden;
+
+    color: #fff !important;
+    text-decoration: none !important;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(125, 190, 235, .55) 0%,
+            rgba(29, 77, 119, .95) 48%,
+            rgba(5, 23, 43, .98) 100%
+        );
+
+    border: 1px solid rgba(170, 218, 250, .90);
+    border-radius: 50px;
+
+    box-shadow:
+        0 0 18px rgba(86, 174, 240, .38),
+        0 8px 22px rgba(0, 15, 35, .22),
+        inset 0 2px 6px rgba(255, 255, 255, .45),
+        inset 0 -4px 8px rgba(0, 0, 0, .25);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+
+/* Reflet animé */
+
+.contact-page .contact-hero-button::before,
+.contact-page .contact-submit-button::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: -120%;
+
+    width: 65%;
+    height: 100%;
+
+    transform: skewX(-25deg);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .42),
+        transparent
+    );
+
+    transition: left .75s ease;
+}
+
+.contact-page .contact-hero-button:hover::before,
+.contact-page .contact-submit-button:hover::before {
+    left: 150%;
+}
+
+.contact-page .contact-hero-button:hover,
+.contact-page .contact-submit-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 25px rgba(86, 174, 240, .52),
+        0 10px 25px rgba(0, 15, 35, .25),
+        inset 0 2px 6px rgba(255, 255, 255, .5);
+}
+
+
+/* Suppression des flèches */
+
+.contact-page .contact-hero-button i,
+.contact-page .contact-submit-button i,
+.contact-page .contact-card-link i {
+    display: none !important;
+}
+
+
+/* ==========================================================
+   4. TITRES DES SECTIONS
+========================================================== */
+
+.contact-page .contact-section-heading {
+    max-width: 760px;
+
+    margin: 0 auto 48px;
+
+    text-align: center;
+}
+
+.contact-page .contact-section-heading .contact-eyebrow {
+    margin-bottom: 13px;
+}
+
+.contact-page .contact-section-heading h2,
+.contact-page .contact-form-intro h2 {
+    margin: 0 0 16px;
+
+    color: var(--contact-navy);
+
+    font-size: clamp(26px, 3.2vw, 38px);
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.contact-page .contact-section-heading p,
+.contact-page .contact-form-intro p {
+    margin: 0;
+
+    color: var(--contact-muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================================
+   5. CARTES DE CONTACT — VERRE GLACÉ CLAIR
+========================================================== */
+
+.contact-page .contact-info-section {
+    position: relative;
+    isolation: isolate;
+
+    padding: 85px 8%;
+}
+
+.contact-page .contact-info-section::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    right: 0;
+    left: 0;
+
+    height: 280px;
+
+    background: linear-gradient(
+        180deg,
+        #123859 0%,
+        rgba(11, 41, 72, .94) 18%,
+        rgba(21, 59, 96, .58) 48%,
+        rgba(143, 209, 255, .14) 78%,
+        transparent 100%
+    );
+
+    pointer-events: none;
+}
+
+.contact-page .contact-info-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+}
+
+
+/* Surface en verre */
+
+.contact-page .contact-glass-card {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 285px;
+    padding: 32px 28px;
+
+    overflow: hidden;
+
+    color: var(--contact-text) !important;
+    text-decoration: none !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, .42),
+            rgba(207, 232, 248, .22) 48%,
+            rgba(255, 255, 255, .48)
+        );
+
+    border: 1px solid rgba(255, 255, 255, .95);
+    border-radius: 25px;
+
+    backdrop-filter: blur(30px) saturate(165%);
+    -webkit-backdrop-filter: blur(30px) saturate(165%);
+
+    box-shadow:
+        0 15px 35px rgba(35, 76, 108, .12),
+        0 0 18px rgba(255, 255, 255, .40),
+        inset 0 2px 4px rgba(255, 255, 255, .98),
+        inset 0 -2px 5px rgba(127, 177, 211, .20);
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease,
+        border-color .4s ease;
+}
+
+
+/* Reflet lumineux intérieur */
+
+.contact-page .contact-glass-card::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    inset: 1px;
+
+    pointer-events: none;
+
+    border-radius: 24px;
+
+    background:
+        radial-gradient(
+            circle at 15% 5%,
+            rgba(255, 255, 255, .80),
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, .18),
+            transparent 60%
+        );
+}
+
+
+/* Halo supérieur */
+
+.contact-page .contact-glass-card::after {
+    content: "";
+
+    position: absolute;
+
+    top: -110px;
+    right: -90px;
+
+    width: 220px;
+    height: 220px;
+
+    pointer-events: none;
+
+    background: rgba(255, 255, 255, .65);
+
+    filter: blur(45px);
+}
+
+
+/* Animation au survol */
+
+.contact-page .contact-glass-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(150, 210, 245, .95);
+
+    box-shadow:
+        0 20px 42px rgba(35, 76, 108, .16),
+        0 0 25px rgba(130, 200, 245, .28),
+        inset 0 2px 4px rgba(255, 255, 255, 1);
+}
+
+
+/* Icônes */
+
+.contact-page .contact-icon {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 23px;
+
+    color: var(--contact-gold);
+    font-size: 21px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, .98),
+            rgba(219, 236, 247, .68)
+        );
+
+    border: 1px solid rgba(255, 255, 255, .98);
+    border-radius: 17px;
+
+    box-shadow:
+        0 6px 18px rgba(45, 85, 115, .12),
+        inset 0 2px 5px rgba(255, 255, 255, 1);
+}
+
+.contact-page .contact-icon i {
+    display: inline-block !important;
+
+    color: var(--contact-gold) !important;
+
+    font-size: 21px !important;
+    line-height: 1 !important;
+}
+
+
+/* Textes des cartes */
+
+.contact-page .contact-card-label {
+    position: relative;
+    z-index: 1;
+
+    margin-bottom: 10px;
+
+    color: #b1925b;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+
+.contact-page .contact-glass-card h3 {
+    position: relative;
+    z-index: 1;
+
+    margin: 0 0 12px;
+
+    color: var(--contact-navy);
+
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-page .contact-glass-card p {
+    position: relative;
+    z-index: 1;
+
+    margin: 0 0 20px;
+
+    color: var(--contact-muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.contact-page .contact-card-link {
+    position: relative;
+    z-index: 1;
+
+    margin-top: auto;
+
+    color: #173d60;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* ==========================================================
+   6. FORMULAIRE — BLEU MARINE ET VERRE
+========================================================== */
+
+.contact-page .contact-form-section {
+    display: grid;
+
+    grid-template-columns: .85fr 1.15fr;
+
+    align-items: center;
+
+    gap: 65px;
+
+    padding: 85px 8%;
+
+    background:
+        radial-gradient(
+            ellipse at 10% 50%,
+            rgba(178, 212, 235, .28),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #e9eff3,
+            #f5f7f8
+        );
+}
+
+.contact-page .contact-form-intro {
+    max-width: 440px;
+}
+
+.contact-page .contact-form-intro .contact-eyebrow {
+    margin-bottom: 15px;
+}
+
+
+/* Carte formulaire marine */
+
+.contact-page .contact-form-card {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+
+    padding: 38px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 90% 0%,
+            rgba(100, 172, 225, .30),
+            transparent 42%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(21, 58, 91, .98),
+            rgba(6, 25, 46, .98)
+        );
+
+    border: 1px solid rgba(157, 204, 238, .52);
+    border-radius: 27px;
+
+    box-shadow:
+        0 18px 45px rgba(8, 34, 59, .20),
+        0 0 20px rgba(103, 170, 220, .14),
+        inset 0 1px 4px rgba(255, 255, 255, .28);
+}
+
+
+/* Reflet supérieur du formulaire */
+
+.contact-page .contact-form-card::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    top: 0;
+    left: 8%;
+
+    width: 84%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .95),
+        rgba(142, 204, 246, .85),
+        transparent
+    );
+}
+
+
+/* Colonnes du formulaire */
+
+.contact-page .contact-form-row {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.contact-page .contact-field {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    margin-bottom: 20px;
+}
+
+.contact-page .contact-field label {
+    margin-bottom: 9px;
+
+    color: #e8f1f9;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* Champs translucides */
+
+.contact-page .contact-field input,
+.contact-page .contact-field textarea,
+.contact-page .contact-field select {
+    box-sizing: border-box;
+
+    display: block;
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: 13px 15px;
+
+    color: #fff;
+
+    font-size: 12px;
+
+    background: rgba(255, 255, 255, .10);
+
+    border: 1px solid rgba(183, 215, 241, .40);
+    border-radius: 12px;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 1px 4px rgba(0, 0, 0, .14),
+        inset 0 1px 2px rgba(255, 255, 255, .09);
+
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease,
+        background .3s ease;
+}
+
+.contact-page .contact-field textarea {
+    min-height: 135px;
+
+    resize: vertical;
+}
+
+.contact-page .contact-field input::placeholder,
+.contact-page .contact-field textarea::placeholder {
+    color: rgba(220, 234, 247, .65);
+}
+
+
+/* Focus lumineux */
+
+.contact-page .contact-field input:focus,
+.contact-page .contact-field textarea:focus,
+.contact-page .contact-field select:focus {
+    border-color: #91d1ff;
+
+    background: rgba(255, 255, 255, .15);
+
+    box-shadow:
+        0 0 0 2px rgba(117, 194, 245, .14),
+        0 0 18px rgba(117, 194, 245, .20);
+}
+
+.contact-page .contact-field select option {
+    color: #102b47;
+    background: #fff;
+}
+
+
+/* Bouton d'envoi */
+
+.contact-page .contact-submit-button {
+    width: 100%;
+    min-height: 56px;
+
+    cursor: pointer;
+}
+
+
+/* ==========================================================
+   7. LES SIX BOUTIQUES — CARTES EN VERRE GLACÉ
+========================================================== */
+
+.contact-page .contact-stores-section {
+    padding: 85px 8%;
+}
+
+.contact-page .contact-stores-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+}
+
+
+/* Carte boutique */
+
+.contact-page .contact-store-card {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 165px;
+
+    padding: 28px;
+
+    overflow: hidden;
+
+    color: var(--contact-text);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, .44),
+            rgba(207, 232, 248, .24),
+            rgba(255, 255, 255, .48)
+        );
+
+    border: 1px solid rgba(255, 255, 255, .96);
+    border-radius: 23px;
+
+    backdrop-filter: blur(28px) saturate(160%);
+    -webkit-backdrop-filter: blur(28px) saturate(160%);
+
+    box-shadow:
+        0 12px 30px rgba(35, 75, 105, .11),
+        0 0 15px rgba(255, 255, 255, .35),
+        inset 0 2px 4px rgba(255, 255, 255, .98),
+        inset 0 -2px 4px rgba(140, 180, 210, .18);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+
+/* Reflet intérieur */
+
+.contact-page .contact-store-card::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    inset: 1px;
+
+    pointer-events: none;
+
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            circle at 15% 5%,
+            rgba(255, 255, 255, .75),
+            transparent 42%
+        );
+}
+
+
+/* Survol */
+
+.contact-page .contact-store-card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(140, 195, 230, .85);
+
+    box-shadow:
+        0 17px 36px rgba(35, 75, 105, .15),
+        0 0 20px rgba(130, 190, 230, .20),
+        inset 0 2px 4px rgba(255, 255, 255, 1);
+}
+
+
+/* Numéros et textes */
+
+.contact-page .contact-store-number {
+    display: block;
+
+    margin-bottom: 17px;
+
+    color: var(--contact-gold);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-page .contact-store-card h3 {
+    margin: 0 0 10px;
+
+    color: var(--contact-navy);
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contact-page .contact-store-card p {
+    margin: 0;
+
+    color: var(--contact-muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   8. TABLETTES
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .contact-page .contact-info-section,
+    .contact-page .contact-stores-section {
+        padding: 65px 5%;
+    }
+
+    .contact-page .contact-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-page .contact-form-section {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 65px 6%;
+    }
+
+    .contact-page .contact-form-intro {
+        max-width: 650px;
+    }
+
+    .contact-page .contact-stores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ==========================================================
+   9. MOBILES
+========================================================== */
+
+@media (max-width: 600px) {
+
+    .contact-page .contact-hero {
+        min-height: 340px;
+
+        margin-top: 24px !important;
+
+        padding: 65px 7%;
+
+        border-radius: 0;
+    }
+
+    .contact-page .contact-hero h1 {
+        font-size: 34px;
+    }
+
+    .contact-page .contact-hero p {
+        font-size: 12px;
+    }
+
+    .contact-page .contact-info-section,
+    .contact-page .contact-stores-section {
+        padding: 55px 6%;
+    }
+
+    .contact-page .contact-section-heading {
+        margin-bottom: 30px;
+    }
+
+    .contact-page .contact-section-heading h2,
+    .contact-page .contact-form-intro h2 {
+        font-size: 25px;
+    }
+
+    .contact-page .contact-info-grid,
+    .contact-page .contact-stores-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .contact-page .contact-glass-card {
+        min-height: 245px;
+        padding: 27px;
+    }
+
+    .contact-page .contact-form-section {
+        padding: 55px 6%;
+    }
+
+    .contact-page .contact-form-card {
+        padding: 25px 19px;
+        border-radius: 22px;
+    }
+
+    .contact-page .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-page .contact-store-card {
+        min-height: 140px;
+    }
+}
+
+
+/* ==========================================================
+   10. ACCESSIBILITÉ ET ANIMATIONS
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-page *,
+    .contact-page *::before,
+    .contact-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
+
+/* ==========================================
+   DIAM OPTIC — CORRECTION MENU CONTACT
+   Correction ciblée, sans modifier style.css
+========================================== */
+
+/* Menu desktop */
+@media (min-width: 992px) {
+
+    body {
+        margin: 0;
+    }
+
+    header {
+        margin: 0;
+        padding: 0;
+    }
+
+    header .menulunette {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        z-index: 9999;
+        box-sizing: border-box;
+    }
+
+    header .menulunette .row.teal {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 145px;
+        height: 145px;
+        margin: 0 !important;
+        padding: 15px 5% !important;
+        box-sizing: border-box;
+    }
+
+    header .menulunette .navbar-brand {
+        display: flex;
+        align-items: center;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    header .menulunette .logo {
+        display: block;
+        width: 200px;
+        height: auto;
+        max-height: 95px;
+        object-fit: contain;
+    }
+
+    header .menulunette nav.navbar {
+        display: flex;
+        align-items: center;
+        margin-left: auto;
+        padding: 0 !important;
+    }
+
+    header .menulunette .navbar-collapse {
+        display: flex !important;
+        align-items: center;
+    }
+
+    header .menulunette #menu-deroulant {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: nowrap;
+        gap: 8px;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    header .menulunette #menu-deroulant > li {
+        float: none;
+        width: auto;
+        height: auto;
+        line-height: normal;
+        margin: 0;
+        padding: 0;
+    }
+
+    header .menulunette #menu-deroulant > li > a.menu {
+        display: block;
+        white-space: nowrap;
+        margin: 0 !important;
+        padding: 10px 12px !important;
+        line-height: 1.4;
+    }
+
+    /* Le contenu commence sous le menu fixe */
+    main.contact-page .contact-hero {
+        margin-top: 145px !important;
+    }
+}
+
+/* Adaptation mobile : ne pas toucher au menu mobile */
+@media (max-width: 991px) {
+    main.contact-page .contact-hero {
+        margin-top: 0 !important;
+    }
+}
+
+/* ==========================================
+   DIAM OPTIC — SYMBOLE EN VERRE GLACÉ
+   Arrière-plan du bandeau Contact
+========================================== */
+
+.contact-page .contact-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+/* Symbole DIAM OPTIC */
+.contact-page .contact-hero-decoration {
+    position: absolute;
+    z-index: 1;
+
+    top: 50%;
+    right: 3%;
+    transform: translateY(-50%);
+
+    width: min(53vw, 700px);
+    height: 105%;
+
+    background-image: url("../image/Logo\ OPTIC\ en\ verre\ givré\ bleu\ et\ doré.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    opacity: 0.32;
+
+    filter:
+        drop-shadow(0 0 12px rgba(143, 209, 255, .35))
+        drop-shadow(0 0 25px rgba(143, 209, 255, .20));
+
+    pointer-events: none;
+}
+
+/* Le texte reste devant le symbole */
+.contact-page .contact-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Tablette */
+@media (max-width: 991px) {
+    .contact-page .contact-hero-decoration {
+        right: -5%;
+        width: 62%;
+        height: 82%;
+        opacity: 0.25;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .contact-page .contact-hero-decoration {
+        right: -17%;
+        width: 84%;
+        height: 70%;
+        opacity: 0.18;
+    }
+}
+

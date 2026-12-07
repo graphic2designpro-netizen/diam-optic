@@ -1,0 +1,700 @@
+
+/* ==========================================
+   DIAM OPTIC - FOOTER GLASSMORPHISM
+========================================== */
+
+.footer-diam {
+    position: relative;
+    width: 100%;
+    padding: 75px 5% 25px;
+    overflow: hidden;
+
+    background: #0b1c32;
+    color: #eef4ff;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Lumière d'ambiance */
+
+.footer-diam::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 400px;
+    top: -220px;
+    left: 35%;
+
+    background: rgba(65, 137, 210, 0.12);
+    filter: blur(100px);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.footer-diam-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* GRILLE PRINCIPALE */
+
+.footer-diam-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.85fr 1.2fr 0.95fr;
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* CARTES EN VERRE */
+
+.footer-diam-card {
+    position: relative;
+    min-width: 0;
+    padding: 32px 25px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.105),
+        rgba(255, 255, 255, 0.025) 55%,
+        rgba(110, 160, 210, 0.07)
+    );
+
+    backdrop-filter: blur(24px) saturate(140%);
+    -webkit-backdrop-filter: blur(24px) saturate(140%);
+
+    border: 1px solid rgba(210, 230, 255, 0.22);
+    border-radius: 22px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.18),
+        inset 0 -15px 30px rgba(0, 0, 0, 0.12),
+        0 15px 35px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Reflet supérieur */
+
+.footer-diam-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.55),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+.footer-diam-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(205, 224, 255, 0.5);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.22),
+        0 20px 42px rgba(0, 0, 0, 0.24);
+}
+
+/* IDENTITÉ */
+
+.footer-diam-logo {
+    display: block;
+    width: 175px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.footer-diam-eyebrow {
+    display: block;
+    color: #d8bd72;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.footer-diam-brand h2 {
+    color: #f4f7ff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 23px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+.footer-diam-brand > p,
+.footer-diam-social > p {
+    color: #c5d2e4;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+/* BOUTON */
+
+.footer-diam-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 500;
+
+    background: rgba(85, 155, 220, 0.16);
+    border: 1px solid rgba(145, 205, 255, 0.55);
+    border-radius: 30px;
+
+    box-shadow:
+        inset 0 0 12px rgba(120, 190, 255, 0.08),
+        0 0 16px rgba(80, 160, 255, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+.footer-diam-button:hover {
+    color: #ffffff;
+    background: rgba(85, 155, 220, 0.30);
+    box-shadow: 0 0 22px rgba(100, 180, 255, 0.28);
+}
+
+/* NUMEROS DE CARTES */
+
+.footer-diam-number {
+    display: block;
+    color: #d8bd72;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+/* TITRES DES CARTES */
+
+.footer-diam-card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 27px;
+}
+
+/* NAVIGATION */
+
+.footer-diam-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-diam-links li {
+    margin-bottom: 17px;
+}
+
+.footer-diam-links a {
+    color: #c5d2e4;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease, padding 0.3s ease;
+}
+
+.footer-diam-links a:hover {
+    color: #e5c66d;
+    padding-left: 5px;
+}
+
+/* COORDONNEES */
+
+.footer-diam-info {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.footer-diam-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.footer-diam-info-item > i {
+    color: #d8bd72;
+    font-size: 17px;
+    width: 20px;
+    padding-top: 3px;
+    text-align: center;
+}
+
+.footer-diam-info-item span {
+    display: block;
+    color: #8fa8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.footer-diam-info-item a,
+.footer-diam-info-item p {
+    display: block;
+    color: #e1e9f4;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer-diam-info-item a:hover {
+    color: #e5c66d;
+}
+
+/* RESEAUX SOCIAUX */
+
+.footer-diam-social-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0 30px;
+}
+
+.footer-diam-social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    color: #f0f5ff;
+    font-size: 17px;
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(220, 235, 255, 0.28);
+    border-radius: 13px;
+
+    transition: all 0.3s ease;
+}
+
+.footer-diam-social-links a:hover {
+    color: #e5c66d;
+    border-color: #d8bd72;
+    background: rgba(216, 189, 114, 0.10);
+    transform: translateY(-4px);
+}
+
+/* HORAIRES */
+
+.footer-diam-hours {
+    border-top: 1px solid rgba(220, 235, 255, 0.16);
+    padding-top: 20px;
+}
+
+.footer-diam-hours > span {
+    display: block;
+    color: #d8bd72;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.footer-diam-hours p {
+    color: #c5d2e4;
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* BAS DE PAGE */
+
+.footer-diam-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 28px;
+    padding: 22px 5px 0;
+
+    border-top: 1px solid rgba(220, 235, 255, 0.16);
+}
+
+.footer-diam-bottom p,
+.footer-diam-bottom a {
+    color: #9eafc5;
+    font-size: 11px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.footer-diam-bottom a:hover {
+    color: #d8bd72;
+}
+
+/* TABLETTES */
+
+@media (max-width: 1100px) {
+    .footer-diam-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILES */
+
+@media (max-width: 575px) {
+    .footer-diam {
+        padding: 45px 18px 22px;
+    }
+
+    .footer-diam-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .footer-diam-card {
+        padding: 28px 23px;
+    }
+
+    .footer-diam-bottom {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+    }
+}
+
+/* ==========================================
+   NOUVELLE DISPOSITION DU FOOTER
+   1 carte verticale + 3 cartes horizontales
+========================================== */
+
+.footer-diam-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.6fr;
+    grid-template-rows: repeat(3, minmax(190px, auto));
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Première carte : identité verticale */
+
+.footer-diam-brand {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Trois cartes de droite */
+
+.footer-diam-grid > .footer-diam-card:nth-child(2),
+.footer-diam-grid > .footer-diam-card:nth-child(3),
+.footer-diam-grid > .footer-diam-card:nth-child(4) {
+    grid-column: 2;
+    min-height: 190px;
+    padding: 25px 30px;
+}
+
+/* Navigation : liens sur une même ligne */
+
+.footer-diam-grid > .footer-diam-card:nth-child(2) {
+    grid-row: 1;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links li {
+    margin: 0;
+}
+
+/* Contact : coordonnées côte à côte */
+
+.footer-diam-grid > .footer-diam-card:nth-child(3) {
+    grid-row: 2;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(3) .footer-diam-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* Réseaux sociaux : disposition horizontale */
+
+.footer-diam-grid > .footer-diam-card:nth-child(4) {
+    grid-row: 3;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(4) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 25px;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(4) .footer-diam-number,
+.footer-diam-grid > .footer-diam-card:nth-child(4) h3,
+.footer-diam-grid > .footer-diam-card:nth-child(4) p {
+    grid-column: 1;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(4) .footer-diam-social-links {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    margin: 0;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(4) .footer-diam-hours {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+/* TABLETTE */
+
+@media (max-width: 1100px) {
+    .footer-diam-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+    }
+
+    .footer-diam-brand {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        min-height: 300px;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(2),
+    .footer-diam-grid > .footer-diam-card:nth-child(3),
+    .footer-diam-grid > .footer-diam-card:nth-child(4) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+    .footer-diam-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-diam-brand {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(2),
+    .footer-diam-grid > .footer-diam-card:nth-child(3),
+    .footer-diam-grid > .footer-diam-card:nth-child(4) {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(3) .footer-diam-info {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(4) {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(4) .footer-diam-social-links {
+        margin: 15px 0;
+    }
+}
+
+/* ==========================================
+   FOOTER DIAM OPTIC - FINITIONS
+========================================== */
+
+/* BOUTON NOUS CONTACTER */
+
+.footer-diam-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+
+    min-width: 230px;
+    min-height: 58px;
+    padding: 15px 30px;
+
+    color: #fff !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none !important;
+
+    background: linear-gradient(
+        120deg,
+        #173d69,
+        #06152b 75%
+    );
+
+    border: 1px solid rgba(225, 195, 120, .85);
+    border-radius: 50px;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.35),
+        0 0 8px rgba(225,195,120,.45),
+        0 0 22px rgba(42,145,255,.55),
+        0 0 38px rgba(42,145,255,.25);
+
+    transition: all .35s ease;
+}
+
+.footer-diam-button:hover {
+    color: #fff !important;
+    background: linear-gradient(120deg, #20558c, #07172e);
+    border-color: #f0d58c;
+
+    box-shadow:
+        inset 0 1px 4px rgba(255,255,255,.4),
+        0 0 12px rgba(225,195,120,.65),
+        0 0 28px rgba(42,145,255,.8),
+        0 0 45px rgba(42,145,255,.35);
+
+    transform: translateY(-2px);
+}
+
+/* FINITIONS FOOTER DIAM OPTIC */
+
+/* Supprimer les numéros 01, 02, 03 */
+.footer-diam-number {
+    display: none !important;
+}
+
+/* Titres : Montserrat, blancs et alignés à gauche */
+.footer-diam-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: #ffffff;
+    text-align: left;
+    margin: 0 0 24px;
+}
+
+/* Navigation : répartition équilibrée */
+.footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px 25px;
+}
+
+.footer-diam-links a {
+    font-size: 14px;
+}
+
+/* Coordonnées : textes plus lisibles */
+.footer-diam-info-item a,
+.footer-diam-info-item p {
+    font-size: 14px;
+}
+
+/* Libellés des coordonnées */
+.footer-diam-info-item span {
+    font-size: 11px;
+}
+
+/* Description des réseaux sociaux */
+.footer-diam-social > p {
+    font-size: 14px;
+}
+
+/* Horaires */
+.footer-diam-hours p {
+    font-size: 13px;
+}
+
+/* Bouton Nous contacter */
+.footer-diam-button {
+    min-width: 230px;
+    min-height: 58px;
+    justify-content: center;
+    padding: 14px 28px;
+    border-radius: 50px;
+    color: #fff !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    background: linear-gradient(120deg, #173d69, #06152b 75%);
+    border: 1px solid rgba(225, 195, 120, .85);
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.35),
+        0 0 8px rgba(225,195,120,.45),
+        0 0 22px rgba(42,145,255,.55);
+}
+
+.footer-diam-button:hover {
+    color: #fff !important;
+    background: linear-gradient(120deg, #20558c, #07172e);
+    box-shadow:
+        0 0 12px rgba(225,195,120,.55),
+        0 0 28px rgba(42,145,255,.75);
+}
+.footer-diam-button i {
+    display: none !important;
+}
+
+/* Alignement des liens et coordonnées sur toutes les pages */
+.footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    justify-content: space-between;
+    gap: 0 12px;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links li {
+    float: none;
+    width: auto;
+    margin: 0;
+}
+
+.footer-diam-grid > .footer-diam-card:nth-child(3) .footer-diam-info {
+    grid-template-columns: minmax(240px, 1.2fr) repeat(2, minmax(0, 1fr));
+}
+
+.footer-diam-info-item,
+.footer-diam-info-item > div {
+    min-width: 0;
+}
+
+.footer-diam-info-item a[href^="mailto:"] {
+    white-space: nowrap;
+    overflow-wrap: normal;
+}
+
+@media (max-width: 1100px) {
+    .footer-diam-grid > .footer-diam-card:nth-child(2) .footer-diam-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: initial;
+    }
+
+    .footer-diam-grid > .footer-diam-card:nth-child(3) .footer-diam-info {
+        grid-template-columns: 1fr;
+    }
+}

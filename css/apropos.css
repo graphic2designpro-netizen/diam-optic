@@ -1,0 +1,460 @@
+.about-page {
+    --about-gold: #d8bd72;
+    --about-text: #e8f0fb;
+    --about-muted: #bdcbe0;
+
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    color: var(--about-text);
+    font-family: 'Montserrat', sans-serif;
+    background:
+        radial-gradient(ellipse at 12% 18%, rgba(80, 145, 205, .18), transparent 35%),
+        radial-gradient(ellipse at 90% 48%, rgba(90, 150, 200, .12), transparent 34%),
+        linear-gradient(145deg, #07182d, #102c49 55%, #0b1c32);
+    scroll-snap-type: none;
+}
+
+.about-shell {
+    width: min(1200px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.about-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 250px 0 70px;
+}
+
+.about-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+    align-items: center;
+    gap: clamp(35px, 6vw, 80px);
+}
+
+.about-eyebrow {
+    display: block;
+    margin: 0 0 16px;
+    color: var(--about-gold);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.about-hero h1 {
+    margin: 0 0 22px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(44px, 6vw, 74px);
+    font-weight: 300;
+    letter-spacing: -2px;
+    line-height: 1.08;
+}
+
+.about-hero-lead {
+    max-width: 570px;
+    margin: 0;
+    color: #d5e4f4;
+    font-size: clamp(20px, 2.4vw, 27px);
+    font-weight: 400;
+    line-height: 1.55;
+}
+
+.about-hero-signature {
+    margin: 26px 0 0;
+    color: var(--about-muted);
+    font-size: 14px;
+    letter-spacing: .3px;
+}
+
+.about-hero-photo,
+.about-portrait,
+.about-family-photo {
+    position: relative;
+    overflow: visible;
+    margin: 0;
+}
+
+.about-hero-photo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+    width: 78%;
+    overflow: hidden;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 28%, #000 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 28%, #000 100%);
+}
+
+.about-hero-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.about-hero-photo::before {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    content: "";
+    background: linear-gradient(90deg, rgba(7, 24, 45, .94), rgba(7, 24, 45, .62) 24%, rgba(7, 24, 45, .12) 68%, transparent);
+    pointer-events: none;
+}
+
+.about-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-hero-photo figcaption,
+.about-portrait figcaption,
+.about-family-photo figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 25px 20px 17px;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.5;
+    z-index: 1;
+    background: linear-gradient(180deg, transparent, rgba(4, 17, 32, .88));
+}
+
+.about-section {
+    padding: clamp(58px, 8vw, 104px) 0;
+}
+
+.about-founder {
+    background: linear-gradient(115deg, rgba(5, 20, 38, .2), rgba(27, 62, 92, .35));
+}
+
+.about-next-section {
+    color: #172a3f;
+    background: #eaf0f4;
+}
+
+.about-today-section {
+    background: linear-gradient(135deg, #07182d, #123451 58%, #0b1c32);
+}
+
+.about-story-card,
+.about-today-card {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+.about-story-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr);
+    align-items: center;
+    gap: clamp(28px, 5vw, 68px);
+}
+
+.about-story-copy h2,
+.about-today-card h2 {
+    margin: 0 0 20px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(27px, 3vw, 38px);
+    font-weight: 400;
+    line-height: 1.25;
+}
+
+.about-story-copy p,
+.about-today-card > p {
+    margin: 0 0 17px;
+    color: var(--about-muted);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.9;
+}
+
+.about-story-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.about-story-copy strong {
+    color: #f4f7ff;
+    font-weight: 600;
+}
+
+.about-next-section .about-eyebrow {
+    color: #94731d;
+}
+
+.about-next-section .about-story-copy h2 {
+    color: #10243a;
+}
+
+.about-next-section .about-story-copy p {
+    color: #46596d;
+}
+
+.about-next-section .about-story-copy strong {
+    color: #142a40;
+}
+
+.about-portrait {
+    display: flex;
+    min-height: clamp(390px, 42vw, 520px);
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.about-portrait::before,
+.about-portrait::after {
+    position: absolute;
+    content: "";
+    pointer-events: none;
+}
+
+.about-portrait::before {
+    inset: -5% -9% -3%;
+    z-index: 1;
+    background: url("../image/motif-diam-optic.png") center / contain no-repeat;
+    mix-blend-mode: multiply;
+    opacity: .18;
+}
+
+.about-portrait::after {
+    top: 10%;
+    left: 12%;
+    z-index: 0;
+    width: 76%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(216, 189, 114, .22), rgba(216, 189, 114, .06) 58%, transparent 70%);
+}
+
+.about-portrait img {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: clamp(390px, 42vw, 520px);
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 22px 22px rgba(0, 0, 0, .2));
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%),
+        linear-gradient(to top, transparent 0%, #000 27%, #000 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%),
+        linear-gradient(to top, transparent 0%, #000 27%, #000 100%);
+    mask-composite: intersect;
+}
+
+.about-portrait figcaption {
+    padding: 8px 10px 12px;
+    background: none;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, .85);
+}
+
+.about-hero-photo figcaption {
+    right: 4%;
+    bottom: 8%;
+    left: auto;
+    z-index: 2;
+    width: 44%;
+    padding: 8px 20px 17px;
+    background: none;
+    text-align: right;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, .85);
+}
+
+.about-next-generation {
+    grid-template-columns: minmax(260px, .7fr) minmax(0, 1fr);
+}
+
+.about-family-photo {
+    width: 100%;
+}
+
+.about-family-photo::before {
+    position: absolute;
+    inset: -8% -10% -4%;
+    z-index: 0;
+    content: "";
+    background: url("../image/motif-diam-optic.png") center / 95% auto no-repeat;
+    mix-blend-mode: multiply;
+    opacity: .18;
+    pointer-events: none;
+}
+
+.about-family-photo img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: clamp(460px, 48vw, 620px);
+    object-fit: contain;
+    object-position: center bottom;
+    -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 28%, #000 100%);
+    mask-image: linear-gradient(to top, transparent 0%, #000 28%, #000 100%);
+}
+
+.about-family-photo figcaption {
+    z-index: 2;
+    padding: 8px 10px 12px;
+    color: #23384d;
+    background: none;
+    text-align: center;
+}
+
+.about-today-card {
+    text-align: center;
+}
+
+.about-today-card > p {
+    max-width: 850px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.about-today-card blockquote {
+    max-width: 850px;
+    margin: 34px auto 22px;
+    padding: 8px 20px;
+    border-left: 2px solid var(--about-gold);
+    color: #fff;
+    font-size: clamp(18px, 2.3vw, 25px);
+    font-weight: 400;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.about-today-card .about-closing {
+    color: var(--about-gold);
+    font-weight: 500;
+}
+
+.about-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+    padding: 13px 22px;
+    border: 1px solid rgba(216, 189, 114, .7);
+    border-radius: 30px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    background: rgba(85, 155, 220, .14);
+    transition: background .25s ease, transform .25s ease;
+}
+
+.about-contact-link:hover,
+.about-contact-link:focus-visible {
+    color: #fff;
+    text-decoration: none;
+    background: rgba(85, 155, 220, .28);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 800px) {
+    .about-hero {
+        padding: 130px 0 55px;
+    }
+
+    .about-hero-grid,
+    .about-story-card,
+    .about-next-generation {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero-grid {
+        gap: 32px;
+    }
+
+    .about-hero-photo {
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        max-width: none;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+
+    .about-hero-photo::before {
+        background: linear-gradient(90deg, rgba(7, 24, 45, .92), rgba(7, 24, 45, .68) 58%, rgba(7, 24, 45, .42));
+    }
+
+    .about-hero-photo figcaption {
+        right: 4%;
+        bottom: 4%;
+        width: 80%;
+    }
+
+    .about-next-generation .about-family-photo {
+        order: 2;
+    }
+
+    .about-next-generation .about-story-copy {
+        order: 1;
+    }
+
+    .about-family-photo img {
+        height: clamp(420px, 110vw, 560px);
+    }
+
+    .about-section {
+        padding: 58px 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .about-hero {
+        padding-top: 140px;
+    }
+}
+
+@media (max-width: 575px) {
+    .about-shell {
+        width: min(100% - 32px, 520px);
+    }
+
+    .about-hero {
+        padding: 120px 0 38px;
+    }
+
+    .about-hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .about-story-card {
+        gap: 25px;
+    }
+
+    .about-portrait {
+        min-height: 330px;
+    }
+
+    .about-portrait img {
+        height: 330px;
+    }
+
+    .about-today-card {
+        padding: 0;
+    }
+
+    .about-section {
+        padding: 46px 0;
+    }
+}

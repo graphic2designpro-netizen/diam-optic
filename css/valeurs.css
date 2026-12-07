@@ -1,0 +1,341 @@
+
+/* ==========================================
+   DIAM OPTIC - SECTION NOS VALEURS
+   FROSTED GLASS / NAVY & GOLD
+========================================== */
+
+.valeurs-section {
+    position: relative;
+    padding: 90px 24px;
+    overflow: hidden;
+    isolation: isolate;
+    color: #fff;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(39,105,171,.24), transparent 55%),
+        linear-gradient(145deg, #071426, #0b1c34 55%, #101b2c);
+    font-family: 'Montserrat-Thin', Arial, sans-serif;
+}
+
+.valeurs-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 12% 75%, rgba(69,157,237,.10), transparent 35%),
+        radial-gradient(circle at 90% 20%, rgba(213,177,59,.09), transparent 35%);
+}
+
+/* TITRE */
+
+.valeurs-heading {
+    max-width: 760px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.valeurs-eyebrow {
+    display: block;
+    margin-bottom: 14px;
+    color: #e4c777;
+    font-size: 11px;
+    font-weight: 400;
+    letter-spacing: 4px;
+}
+
+.valeurs-heading h2 {
+    margin: 0 0 14px;
+    color: #fff;
+    font-family: 'Montserrat-Thin', Arial, sans-serif;
+    font-size: clamp(36px, 4vw, 50px);
+    font-weight: 300;
+    letter-spacing: -1px;
+}
+
+.valeurs-heading p {
+    margin: 0;
+    color: rgba(235,243,255,.82);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+/* ESPACEMENT DES CARTES */
+
+.valeurs-grid > div {
+    display: flex;
+    margin-bottom: 24px;
+}
+
+/* CARTES EN VERRE GLACE */
+
+.valeur-card {
+    position: relative;
+    width: 100%;
+    min-height: 300px;
+    padding: 30px 26px;
+    overflow: hidden;
+
+    border: 1px solid rgba(180,215,250,.28);
+    border-radius: 22px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.16),
+        rgba(75,125,177,.10) 38%,
+        rgba(7,24,48,.58) 100%
+    );
+
+    backdrop-filter: blur(22px) saturate(150%);
+    -webkit-backdrop-filter: blur(22px) saturate(150%);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.32),
+        inset 0 -1px 2px rgba(255,255,255,.08),
+        0 18px 40px rgba(0,0,0,.22),
+        0 0 18px rgba(68,150,230,.08);
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+}
+
+/* REFLET SUR LE VERRE */
+
+.valeur-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.20),
+        transparent 28%,
+        transparent 75%,
+        rgba(224,190,116,.09)
+    );
+}
+
+/* LUMIERE AU SURVOL */
+
+.valeur-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(224,195,130,.65);
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.42),
+        0 22px 48px rgba(0,0,0,.30),
+        0 0 22px rgba(67,155,245,.25),
+        0 0 12px rgba(213,177,59,.12);
+}
+
+/* ICÔNES EN VERRE */
+
+.valeur-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 26px;
+
+    border: 1px solid rgba(211,226,245,.58);
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.30),
+        rgba(130,167,204,.13) 45%,
+        rgba(10,34,62,.58)
+    );
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.72),
+        inset 0 -2px 3px rgba(255,255,255,.12),
+        0 7px 18px rgba(0,0,0,.22),
+        0 0 12px rgba(88,171,245,.20);
+}
+
+.valeur-icon i {
+    color: #e6c77c;
+    font-size: 25px;
+    text-shadow:
+        0 1px 2px rgba(255,255,255,.5),
+        0 0 12px rgba(225,192,116,.25);
+}
+
+/* TEXTES DES CARTES */
+
+.valeur-card h3 {
+    position: relative;
+    margin: 0 0 15px;
+    color: #fff;
+    font-family: 'Montserrat-Thin', Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.valeur-card p {
+    position: relative;
+    margin: 0;
+    color: rgba(237,244,255,.88);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+    .valeurs-section {
+        padding: 65px 14px;
+    }
+
+    .valeurs-heading {
+        margin-bottom: 32px;
+    }
+
+    .valeurs-heading h2 {
+        font-size: 35px;
+    }
+
+    .valeur-card {
+        min-height: 250px;
+        padding: 25px 22px;
+    }
+
+    .valeur-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 20px;
+    }
+
+    .valeur-card h3 {
+        font-size: 20px;
+    }
+
+    .valeur-card p {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .valeur-card {
+        transition: none;
+    }
+}
+
+/* ==========================================
+   FINITION PREMIUM - VERRE GLACE DIAM OPTIC
+========================================== */
+
+/* Titre général centré */
+.valeurs-heading {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.valeurs-heading h2 {
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: -1.5px;
+}
+
+/* Cartes : verre fumé et reflets lumineux */
+.valeur-card {
+    background:
+        radial-gradient(circle at 82% 12%,
+            rgba(235,195,105,.22), transparent 25%),
+        radial-gradient(circle at 12% 90%,
+            rgba(210,230,255,.20), transparent 28%),
+        linear-gradient(
+            145deg,
+            rgba(225,238,255,.22),
+            rgba(100,145,190,.13) 40%,
+            rgba(5,17,35,.76) 100%
+        );
+
+    border: 1px solid rgba(220,232,250,.48);
+
+    backdrop-filter: blur(25px) saturate(170%);
+    -webkit-backdrop-filter: blur(25px) saturate(170%);
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.55),
+        inset 0 -1px 3px rgba(255,255,255,.12),
+        0 18px 45px rgba(0,0,0,.32),
+        0 0 18px rgba(110,175,240,.13),
+        0 0 8px rgba(225,190,115,.12);
+}
+
+/* Reflet brillant sur le verre */
+.valeur-card::before {
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,.30),
+        rgba(255,255,255,.04) 22%,
+        transparent 48%,
+        transparent 75%,
+        rgba(225,190,115,.14)
+    );
+}
+
+/* Texte toujours au premier plan et aligné à gauche */
+.valeur-card h3,
+.valeur-card p {
+    position: relative;
+    z-index: 1;
+    text-align: left !important;
+}
+
+/* Titres plus lisibles */
+.valeur-card h3 {
+    font-weight: 500;
+    font-size: 22px;
+    color: #fff;
+}
+
+/* Descriptions plus lisibles */
+.valeur-card p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.85;
+    color: rgba(245,248,255,.94);
+}
+
+/* Icônes : verre transparent et reflet */
+.valeur-icon {
+    background:
+        radial-gradient(circle at 30% 20%,
+            rgba(255,255,255,.48), transparent 45%),
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.32),
+            rgba(100,150,200,.16) 55%,
+            rgba(5,25,48,.65)
+        );
+
+    border: 1px solid rgba(230,240,255,.72);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.8),
+        inset 0 -2px 4px rgba(255,255,255,.15),
+        0 8px 20px rgba(0,0,0,.25),
+        0 0 14px rgba(100,180,255,.25);
+}
+
+/* Survol lumineux */
+.valeur-card:hover {
+    border-color: rgba(235,204,133,.85);
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,.65),
+        0 22px 50px rgba(0,0,0,.38),
+        0 0 25px rgba(90,170,255,.30),
+        0 0 18px rgba(225,190,115,.22);
+}
+

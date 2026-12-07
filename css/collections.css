@@ -1,0 +1,403 @@
+
+/* =========================================
+   DIAM OPTIC — COLLECTIONS
+========================================= */
+
+.collections-page {
+    --navy: #07182f;
+    --gold: #d6b33f;
+    --white: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    overflow: hidden;
+    background: #f4f6f9;
+}
+
+/* MOTIF EN ARRIÈRE-PLAN */
+
+.collections-category {
+    position: relative;
+    isolation: isolate;
+    padding: 90px 25px 110px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 50%,
+        rgba(20, 48, 91, 0.08),
+        transparent 65%),
+        #f4f6f9;
+}
+
+.collections-category::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 620px;
+    height: 620px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -42%);
+    background: url("../image/motif-diam-optic.png") center / contain no-repeat;
+    opacity: 0.045;
+    pointer-events: none;
+}
+
+/* TITRES */
+
+.collections-heading {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin: 0 auto 65px;
+}
+
+.collections-eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    color: #b99a48;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.collections-heading h2 {
+    color: var(--navy);
+    font-size: clamp(34px, 4vw, 54px);
+    font-weight: 300;
+    margin-bottom: 16px;
+}
+
+.collections-heading p {
+    color: #737d8b;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/* CARROUSEL */
+
+.collection-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 1150px;
+    height: 570px;
+    margin: 0 auto;
+    perspective: 1400px;
+}
+
+.collection-track {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+
+/* CARTES CARRÉES */
+
+.collection-card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 390px;
+    height: 390px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow:
+        0 25px 60px rgba(5, 20, 43, 0.18),
+        inset 0 1px 1px rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transform:
+        translate(-50%, -50%)
+        translateX(calc(var(--position, 0) * 245px))
+        scale(0.78);
+    opacity: 0;
+    filter: blur(2px);
+    z-index: 1;
+    cursor: pointer;
+    transition:
+        transform 0.65s cubic-bezier(.2,.75,.25,1),
+        opacity 0.65s ease,
+        filter 0.65s ease,
+        box-shadow 0.65s ease;
+    pointer-events: none;
+}
+
+.collection-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* POSITIONS DES CARTES */
+
+.collection-card[data-position="0"] {
+    --position: 0;
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    filter: none;
+    z-index: 5;
+    pointer-events: auto;
+    box-shadow:
+        0 30px 75px rgba(5, 20, 43, 0.28),
+        0 0 0 1px rgba(214, 179, 63, 0.55);
+}
+
+.collection-card[data-position="1"] {
+    --position: 1;
+    transform: translate(-50%, -50%) translateX(245px) scale(0.78) rotateY(-13deg);
+    opacity: 0.78;
+    filter: blur(0.5px);
+    z-index: 4;
+    pointer-events: auto;
+}
+
+.collection-card[data-position="-1"] {
+    --position: -1;
+    transform: translate(-50%, -50%) translateX(-245px) scale(0.78) rotateY(13deg);
+    opacity: 0.78;
+    filter: blur(0.5px);
+    z-index: 4;
+    pointer-events: auto;
+}
+
+.collection-card[data-position="2"] {
+    transform: translate(-50%, -50%) translateX(420px) scale(0.58) rotateY(-20deg);
+    opacity: 0.35;
+    z-index: 2;
+}
+
+.collection-card[data-position="-2"] {
+    transform: translate(-50%, -50%) translateX(-420px) scale(0.58) rotateY(20deg);
+    opacity: 0.35;
+    z-index: 2;
+}
+
+.collection-card.image-error {
+    display: none;
+}
+
+/* FLÈCHES */
+
+.collection-arrow {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid rgba(214, 179, 63, 0.7);
+    color: white;
+    background: rgba(7, 24, 47, 0.88);
+    font-size: 22px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(7, 24, 47, 0.2);
+}
+
+.collection-arrow:hover {
+    background: var(--gold);
+    color: var(--navy);
+    box-shadow: 0 0 22px rgba(214, 179, 63, 0.35);
+}
+
+.collection-prev {
+    left: 15px;
+}
+
+.collection-next {
+    right: 15px;
+}
+
+/* COMPTEUR */
+
+.collection-counter {
+    position: absolute;
+    z-index: 10;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+
+/* DEUXIÈME SECTION */
+
+.collections-sun {
+    background: #eaf0f5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .collection-carousel {
+        height: 470px;
+    }
+
+    .collection-card {
+        width: 310px;
+        height: 310px;
+    }
+
+    .collection-card[data-position="1"] {
+        transform: translate(-50%, -50%) translateX(190px) scale(0.72) rotateY(-13deg);
+    }
+
+    .collection-card[data-position="-1"] {
+        transform: translate(-50%, -50%) translateX(-190px) scale(0.72) rotateY(13deg);
+    }
+
+    .collection-card[data-position="2"] {
+        transform: translate(-50%, -50%) translateX(320px) scale(0.5);
+    }
+
+    .collection-card[data-position="-2"] {
+        transform: translate(-50%, -50%) translateX(-320px) scale(0.5);
+    }
+}
+
+@media (max-width: 600px) {
+    .collections-category {
+        padding: 65px 10px 85px;
+    }
+
+    .collections-heading {
+        margin-bottom: 35px;
+    }
+
+    .collection-carousel {
+        height: 390px;
+    }
+
+    .collection-card {
+        width: min(76vw, 290px);
+        height: min(76vw, 290px);
+        border-radius: 17px;
+    }
+
+    .collection-card[data-position="1"] {
+        transform: translate(-50%, -50%) translateX(125px) scale(0.65);
+        opacity: 0.55;
+    }
+
+    .collection-card[data-position="-1"] {
+        transform: translate(-50%, -50%) translateX(-125px) scale(0.65);
+        opacity: 0.55;
+    }
+
+    .collection-card[data-position="2"],
+    .collection-card[data-position="-2"] {
+        opacity: 0;
+    }
+
+    .collection-arrow {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .collection-prev {
+        left: 3px;
+    }
+
+    .collection-next {
+        right: 3px;
+    }
+}
+
+/* CORRECTION DU CONTENEUR DE LA PAGE COLLECTIONS */
+
+main.collections-page {
+    height: auto !important;
+    min-height: 300vh;
+    max-height: none !important;
+    overflow: visible !important;
+    overflow-y: visible !important;
+    scroll-snap-type: none !important;
+    position: relative;
+    display: block;
+}
+
+.collections-page .collections-category {
+    min-height: 900px;
+    height: auto;
+}
+
+.collections-page + .footer-diam {
+    position: relative;
+    z-index: 2;
+}
+
+/* =====================================
+   COLLECTIONS - VERSION MOBILE
+===================================== */
+
+@media (max-width: 767px) {
+
+    .collections-hero {
+        min-height: 440px;
+        padding: 130px 22px 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .collections-hero-content {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .collections-hero .collections-eyebrow {
+        display: block;
+        color: #b99a50;
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 18px;
+    }
+
+    .collections-hero h1 {
+        color: #0b1c32;
+        font-size: clamp(34px, 9vw, 46px);
+        line-height: 1.15;
+        margin: 0 0 20px;
+        text-align: center;
+    }
+
+    .collections-hero p {
+        color: #687483;
+        font-size: 15px;
+        line-height: 1.8;
+        max-width: 360px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .collections-line {
+        margin: 25px auto 0;
+    }
+
+    .collections-heading {
+        padding: 65px 20px 35px;
+        text-align: center;
+    }
+
+    .collections-heading h2 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .collections-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 340px;
+        margin: 15px auto 0;
+    }
+}

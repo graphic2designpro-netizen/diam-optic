@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="fr-SN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de perception des couleurs | DIAM OPTIC</title>
+    <meta name="description" content="Testez votre perception des couleurs avec 12 planches illustrées. Résultat indicatif uniquement : ce test ne pose aucun diagnostic médical.">
+    <link rel="canonical" href="https://diamoptic.com/test.html">
+    <meta name="robots" content="index,follow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_SN">
+    <meta property="og:site_name" content="DIAM OPTIC">
+    <meta property="og:title" content="Test de perception des couleurs | DIAM OPTIC">
+    <meta property="og:description" content="Testez votre perception des couleurs avec 12 planches illustrées. Résultat indicatif uniquement : ce test ne pose aucun diagnostic médical.">
+    <meta property="og:url" content="https://diamoptic.com/test.html">
+    <meta property="og:image" content="https://diamoptic.com/image/logo-diam-optic.png">
+    <meta property="og:image:alt" content="Logo DIAM OPTIC">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Test de perception des couleurs | DIAM OPTIC">
+    <meta name="twitter:description" content="Testez votre perception des couleurs avec 12 planches illustrées. Résultat indicatif uniquement : ce test ne pose aucun diagnostic médical.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://diamoptic.com/test.html#webpage",
+          "url": "https://diamoptic.com/test.html",
+          "name": "Test de perception des couleurs | DIAM OPTIC",
+          "description": "Testez votre perception des couleurs avec 12 planches illustrées. Résultat indicatif uniquement : ce test ne pose aucun diagnostic médical.",
+          "inLanguage": "fr-SN",
+          "isPartOf": {
+            "@id": "https://diamoptic.com/#website"
+          },
+          "about": {
+            "@id": "https://diamoptic.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://diamoptic.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Daltonisme",
+              "item": "https://diamoptic.com/daltonisme.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Test de perception des couleurs",
+              "item": "https://diamoptic.com/test.html"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="bootstrap-4.5.0-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="css/test.css">
+    <link rel="stylesheet" href="css/site-buttons.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="image/favicon-diam-optic.png">
+</head>
+
+<body>
+
+<header class="test-header">
+    <a href="index.html" class="test-brand">
+        <img src="image/logo-diam-optic.png" alt="DIAM OPTIC">
+    </a>
+    <a href="daltonisme.html" class="back-link">Retour au daltonisme</a>
+</header>
+
+<main class="test-page">
+
+    <section class="test-intro">
+        <span class="eyebrow">DIAM OPTIC · SANTÉ VISUELLE</span>
+        <h1>Explorez votre perception <span>des couleurs</span></h1>
+        <p>
+            Observez chaque planche et sélectionnez le chiffre
+            ou la réponse que vous distinguez.
+        </p>
+    </section>
+
+    <section class="test-panel">
+
+        <div class="progress-area">
+            <div class="progress-label">
+                <span id="step-label">PLANCHE 01 / 12</span>
+                <span id="progress-percent">8 %</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <div id="question-area">
+
+            <div class="plate-heading">
+                <span class="plate-number" id="plate-number">01</span>
+                <h2>Quel chiffre voyez-vous ?</h2>
+                <p>Regardez la planche attentivement, puis choisissez votre réponse.</p>
+            </div>
+
+            <div class="plate-image-wrap">
+                <img id="plate-image" src="image/image-test/01.jpg" alt="Planche de test de perception des couleurs">
+            </div>
+
+            <div class="answers-area">
+                <p class="answers-title">VOTRE RÉPONSE</p>
+                <div id="answers-list" class="answers-list"></div>
+            </div>
+
+            <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+
+            <div class="test-actions">
+                <button type="button" id="validate-btn" class="gold-button">
+                    Valider ma réponse
+                </button>
+
+                <button type="button" id="next-btn" class="gold-button" hidden>
+                    Planche suivante
+                </button>
+            </div>
+
+        </div>
+
+        <div id="result-area" class="result-area" hidden>
+            <span class="eyebrow">DIAM OPTIC · FIN DU PARCOURS</span>
+            <h2>Vous avez terminé le test.</h2>
+            <p class="result-count" id="result-count">12 / 12</p>
+            <p id="result-message"></p>
+            <a href="daltonisme.html" class="gold-button result-link">
+                Retour à la page Daltonisme
+            </a>
+            <button type="button" id="restart-btn" class="restart-button">
+                Recommencer le test
+            </button>
+        </div>
+
+    </section>
+
+    <p class="medical-note">
+        Ce test est proposé à titre informatif uniquement.
+        Il ne constitue pas un diagnostic médical et ne remplace pas
+        un examen réalisé par un optométriste ou un ophtalmologiste.
+        Les conditions d'affichage, l'écran et la luminosité peuvent
+        influencer la perception des couleurs.
+    </p>
+
+</main>
+
+<footer class="test-footer">
+    <p>© 2026 DIAM OPTIC — Tous droits réservés.</p>
+</footer>
+
+<script src="test.js"></script>
+
+</body>
+</html>

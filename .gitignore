@@ -1,0 +1,27 @@
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+._*
+
+# Configuration des éditeurs
+.idea/
+.vscode/
+
+# Fichiers source d’image non utilisés par le site
+image/*.xcf
+
+# Dépendances
+node_modules/
+
+# Fichiers de compilation
+dist/
+build/
+
+# Fichiers confidentiels
+.env
+.env.*
+!.env.example
+
+# Journaux
+*.log

@@ -1,0 +1,88 @@
+.btn-glass,
+.contact-page .contact-hero-button,
+.contact-page .contact-submit-button,
+.contact-page .contact-card-link,
+.dalto-button,
+.footer-diam-button,
+.about-contact-link,
+.gold-button,
+.restart-button {
+    display: inline-flex;
+    min-width: 0;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    padding: 14px 30px;
+    border: 1px solid rgba(218, 185, 91, .9);
+    border-radius: 50px;
+    color: #fff !important;
+    font-family: Montserrat, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none !important;
+    background: linear-gradient(145deg, #244873, #102a4b 55%, #06182e);
+    box-shadow:
+        inset 0 2px 5px rgba(255, 255, 255, .32),
+        inset 0 -4px 9px rgba(0, 0, 0, .45),
+        0 0 9px rgba(30, 145, 255, .76),
+        0 0 20px rgba(30, 145, 255, .4),
+        0 7px 18px rgba(0, 0, 0, .36);
+    cursor: pointer;
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease,
+        background-color .3s ease;
+}
+
+.btn-glass:hover,
+.contact-page .contact-hero-button:hover,
+.contact-page .contact-submit-button:hover,
+.contact-page .contact-card-link:hover,
+.dalto-button:hover,
+.footer-diam-button:hover,
+.about-contact-link:hover,
+.gold-button:hover,
+.restart-button:hover {
+    color: #fff !important;
+    border-color: #f0d17a;
+    text-decoration: none !important;
+    background: linear-gradient(145deg, #315c8b, #12365c 55%, #071b34);
+    box-shadow:
+        inset 0 2px 6px rgba(255, 255, 255, .4),
+        0 0 13px rgba(30, 145, 255, .9),
+        0 0 27px rgba(30, 145, 255, .55),
+        0 9px 22px rgba(0, 0, 0, .42);
+    transform: translateY(-2px);
+}
+
+.btn-glass:focus-visible,
+.contact-page .contact-hero-button:focus-visible,
+.contact-page .contact-submit-button:focus-visible,
+.contact-page .contact-card-link:focus-visible,
+.dalto-button:focus-visible,
+.footer-diam-button:focus-visible,
+.about-contact-link:focus-visible,
+.gold-button:focus-visible,
+.restart-button:focus-visible {
+    outline: 2px solid #a9ddff;
+    outline-offset: 3px;
+}
+
+.contact-page .contact-submit-button:disabled,
+.gold-button:disabled,
+.restart-button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.restart-button {
+    display: flex;
+    width: max-content;
+    margin: 20px auto 0;
+}

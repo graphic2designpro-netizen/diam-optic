@@ -1,0 +1,2284 @@
+/* projet final */
+/* par Hadia Blidi */
+/* Le 19-06-2020 */
+
+@font-face{
+    src: url("../fonts/Montserrat-Thin.ttf");
+    font-family: Montserrat-Thin;
+
+}
+
+@font-face{
+    src: url("../fonts/static/Comfortaa-Medium.ttf");
+    font-family: Comfortaa;
+
+}
+@font-face {
+    src: url("../fonts/AbrilFatface-Regular");
+    font-family: AbrilFatface-Regular;
+}
+
+
+.banniere{
+    background-image: url("../image/background2.jpg");
+    background-repeat: no-repeat;
+    background-color: #2b2b2b;
+    background-position: bottom center;
+    background-size: cover;
+    margin: auto;
+    position: relative;
+}
+
+.mobile-home-hero {
+    display: none;
+}
+
+.parallax1 {
+    /* L’image du Parallax */
+    background-image: url("../image/desert-790640.jpg");
+    /* L’hauteur du Parallax */
+    min-height: 300px;
+    /* Création de l’effet */
+    background-attachment: fixed;
+    background-position: 50% -40px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.parallax2 {
+    /* L’image du Parallax */
+    background-image: url("../image/desert-695079.jpg");
+    /* L’hauteur du Parallax */
+    min-height: 300px;
+    /* Création de l’effet */
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+h2{
+    font-family: Comfortaa;
+    font-size: 50px;
+    color: #3E63AB;
+}
+h1{
+    font-family: Montserrat-Thin;
+    font-size: 2rem;
+    color: #3E63AB;
+}
+hr{
+    background: #3E63AB;
+    height: 2px;
+    border-style: none;
+    margin: 2% 0
+}
+h4{
+    font-family: Comfortaa;
+    font-size: 1rem;
+    color: #a1afae;
+
+}
+h5{
+    font-family: Comfortaa;
+    color: black;
+    font-size: 2rem;
+    line-height: 2rem;
+
+}
+
+h3{
+    font-family: Comfortaa;
+    font-size: 17px;
+    color: white;
+    text-align: center;
+
+}
+h6{
+    font-family: Comfortaa;
+    font-size: 1rem;
+    color: black;
+    line-height: 1.5rem;
+}
+dl{
+    font-family: Comfortaa;
+    font-size: 1rem;
+    margin: 2rem;
+    color: white;
+    text-align: justify;
+}
+p{
+    font-family: Comfortaa;
+    font-size: 1rem;
+    margin: 1rem;
+    color: white;
+}
+
+.flimfin{
+
+}
+
+.logo{
+    width: 160px;
+    height: 60px;
+
+}
+.verreploalrise{
+    width: 980px;
+    height: 760px;
+
+
+}
+
+.nupolard{
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+.imglunette{
+    height: 300px;
+    width: 450px;
+}
+.zone1{
+    padding-bottom: 10rem;
+}
+
+.fa{
+    color: white;
+    font-size: 2rem;
+}
+.fas{
+    color:white;
+    font-size: 4rem;
+
+}
+.eye{
+    width: 500px;
+    height: 450px;
+}
+.icon{
+    margin-top: 6rem;
+    padding-left: 11rem;
+}
+.carousel-inner img {
+    width: 100%;
+    height: 100%;
+}
+.nouveauter{
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+.blokbleu{
+    background-color: #2c3242;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+
+}
+.servicestitre{
+    font-size: 4rem;
+    color: white;
+}
+
+.titreparllaxe{
+    font-size: 3rem;
+    font-family: Comfortaa;
+    color: black;
+}
+.box{
+    padding-bottom: 3rem;
+}
+.box:hover{
+    -ms-transform: scale(1.5); /* IE 9 */
+    -webkit-transform: scale(1.5); /* Safari 3-8 */
+    transform: scale(1.5);
+}
+.titrecellulaire{
+
+    padding-top: 55rem;
+
+
+}
+
+@media only screen and (max-width: 731px){
+    h5{
+        font-size: 1rem;
+    }
+    .titreparllaxe{
+        font-size: 1rem;
+    }
+    .imagecell{
+        width: 100%;
+        height: 100%;
+
+    }
+    .verreploalrise{
+        width: 10%;
+        height: 10%;
+    }
+    .eye{
+        width: 78%;
+        height: 98%;
+    }
+    .btn{
+        font-size: 16px;
+    }
+
+    .banniere{
+        background-image: none;
+        margin: auto;
+        position: relative;
+        isolation: isolate;
+        min-height: 100vh;
+        min-height: 100svh;
+        background-color: #06172e;
+    }
+
+    .banniere::before {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        content: "";
+        background-image:
+            linear-gradient(180deg, rgba(4, 17, 40, .1), transparent 38%, rgba(4, 17, 40, .18)),
+            url("../image/background2.jpg");
+        background-repeat: no-repeat;
+        background-position: center center, 74% 80%;
+        background-size: cover, auto 120%;
+        filter: brightness(1.6) saturate(1.45) contrast(1.08);
+        pointer-events: none;
+    }
+
+    .mobile-home-hero {
+        position: relative;
+        display: flex;
+        z-index: 1;
+        min-height: 100vh;
+        min-height: 100svh;
+        flex-direction: column;
+        align-items: center;
+        padding: 22px 26px clamp(96px, 14vh, 132px);
+    }
+
+    .mobile-home-logo {
+        position: absolute;
+        top: 22px;
+        left: 50%;
+        display: block;
+        width: clamp(145px, 43vw, 185px);
+        height: auto;
+        transform: translateX(-50%);
+    }
+
+    .mobile-home-copy {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 430px);
+        margin: auto auto 0;
+        text-align: left;
+    }
+
+    .mobile-home-copy h1 {
+        margin: 0 0 12px;
+        color: #fff;
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: clamp(28px, 8.5vw, 40px);
+        font-weight: 400;
+        line-height: 1.08;
+    }
+
+    .mobile-home-copy h1 em {
+        color: #e4b75f;
+        font-weight: 400;
+    }
+
+    .mobile-home-rule {
+        display: block;
+        width: 52px;
+        height: 2px;
+        margin: 0 0 12px;
+        background: linear-gradient(90deg, #f1c76a, rgba(241, 199, 106, 0));
+    }
+
+    .mobile-home-copy p {
+        max-width: 330px;
+        margin: 0 0 18px;
+        color: #e7edf7;
+        font-family: Manrope, sans-serif;
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    .mobile-home-copy .btn-glass {
+        min-width: 0;
+        min-height: 48px;
+        max-width: 100%;
+        padding: 12px 20px;
+        font-size: 12px;
+        letter-spacing: .2px;
+        text-transform: uppercase;
+    }
+
+    .mobile-home-scroll {
+        position: absolute;
+        bottom: 24px;
+        left: 50%;
+        width: 17px;
+        height: 28px;
+        border: 1px solid rgba(255, 255, 255, .78);
+        border-radius: 12px;
+        transform: translateX(-50%);
+    }
+
+    .mobile-home-scroll span {
+        position: absolute;
+        top: 5px;
+        left: 50%;
+        width: 3px;
+        height: 5px;
+        border-radius: 3px;
+        background: #e9bd67;
+        transform: translateX(-50%);
+    }
+    .servicestitre{
+        font-size: 3rem;
+    }
+    .blokbleu{
+        background-color: #410552;
+
+    }
+
+    .joindre{
+        font-size: 1rem;
+    }
+    .logofooter{
+        text-align: center;
+    }
+}
+@media screen and (min-width: 1024px) and (max-width: 1366px) {
+    ul li {
+        float: left;
+        width: 125px;
+        height: 40px;
+
+    }
+    .imageblok1{
+        text-align: center;
+    }
+    .blok1{
+        margin-left: 13rem;
+        padding: 12px;
+    }
+    .titreparllaxe{
+        font-size: 2.25rem;
+    }
+   .imageblok1{
+
+
+   }
+   .joindre{
+       font-size: 1rem;
+   }
+
+}
+
+/*image nouvelle géneration*/
+.verreploalrise{
+    width: 550px;
+    height: 400px;
+    margin-bottom: 8rem;
+}
+/*zon1 image hover*/
+
+.blok1 {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+
+}
+
+.imageblok1 {
+    display: block;
+    width: 434px;
+    height: 560px;
+    padding: 0;
+
+
+}
+.imagebleu{
+    padding-left: 3rem;
+}
+
+
+.overlay {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    background-color: #0d293e;
+    overflow: hidden;
+    width: 434px;
+    height:0;
+    transition: .7s ease;
+
+
+}
+
+.blok1:hover .overlay {
+    bottom: 0;
+    height: 560px;
+    opacity: .8;
+    padding: 0;
+    margin: 0;
+
+}
+
+
+/*boutton*/
+
+
+
+.btn {
+    cursor: pointer;
+    position: relative;
+    padding: 10px 20px;
+    font-size: 28px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transition: all 1s;
+    font-family: Comfortaa;
+    color: white;
+}
+
+
+.btn:after, .btn:before {
+    content: " ";
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    border: 0px solid #fff;
+    transition: all 1s;
+
+}
+.btn:after {
+    top: -1px;
+    left: -1px;
+    border-top: 5px solid white;
+    border-left: 5px solid white;
+}
+.btn:before {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 5px solid white;
+    border-right: 5px solid white;
+}
+.btn:hover {
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.btn:hover:before, .btn:hover:after {
+    width: 100%;
+    height: 100%;
+}
+
+.data-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5rem;
+    padding-bottom: 20rem;
+
+}
+
+
+
+/*image*/
+.hover14 figure {
+    position: relative;
+}
+.hover14 figure::before {
+    position: absolute;
+    top: 0;
+    left: -75%;
+    z-index: 2;
+    display: block;
+    content: '';
+    width: 50%;
+    height: 100%;
+    background: -webkit-linear-gradient(left, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+    -webkit-transform: skewX(-25deg);
+    transform: skewX(-25deg);
+}
+.hover14 figure:hover::before {
+    -webkit-animation: shine .75s;
+    animation: shine .75s;
+}
+@-webkit-keyframes shine {
+    100% {
+        left: 125%;
+    }
+}
+@keyframes shine {
+    100% {
+        left: 125%;
+    }
+}
+
+.text{
+    display:inline-block;
+    overflow:hidden;
+    white-space:nowrap;
+    font-family: Montserrat-Thin;
+    font-size: 5rem;
+    color: #3E63AB;
+}
+
+
+/*Titre*/
+/* Chrome, Safari, Opera */
+@-webkit-keyframes drawBorderFromCenter {
+    0% {
+        background-size: 0 2px, 0 0, 100% 100%;
+    }
+    20% {
+        background-size: 100% 2px, 100% 0, 100% 100%;
+    }
+    66%
+    {
+        background-size: 100% 2px, 100% 98%, 100% 100%;
+    }
+    99%
+    {
+        background-size: 100% 2px, 100% 98%, 0 2px;
+    }
+}
+
+
+
+
+
+
+Resources
+
+.text:first-of-type {    /* For increasing performance
+                       ID/Class should've been used.
+                       For a small demo
+                       it's okaish for now */
+    animation: showup 7s infinite;
+}
+
+.text:last-of-type {
+    width:0px;
+    animation: reveal 7s infinite;
+}
+
+.text:last-of-type span {
+    margin-left:-355px;
+    animation: slidein 7s infinite;
+}
+
+@keyframes showup {
+    0% {opacity:0;}
+    20% {opacity:1;}
+    80% {opacity:1;}
+    100% {opacity:0;}
+}
+
+@keyframes slidein {
+    0% { margin-left:-800px; }
+    20% { margin-left:-800px; }
+    35% { margin-left:0px; }
+    100% { margin-left:0px; }
+}
+
+@keyframes reveal {
+    0% {opacity:0;width:0px;}
+    20% {opacity:1;width:0px;}
+    30% {width:355px;}
+    80% {opacity:1;}
+    100% {opacity:0;width:500px;}
+}
+.titre{
+    font-size: 3rem;
+    color: white;
+}
+.titreanimer{
+    padding-top: 16rem;
+}
+
+
+
+
+
+/* NAVbar */
+
+/* Top and Bottom borders go out */
+
+.menulunette{
+    background-color: #061629 !important;
+    position: fixed;
+    z-index: 999;
+}
+.menulunette {
+    transition: transform 0.35s ease;
+}
+
+.menulunette.menu-cache {
+    transform: translateY(-100%);
+}
+
+div.teal a{
+    color: #FFF;
+    text-decoration: none;
+    font: 20px Raleway;
+    margin: 0px 10px;
+    padding: 10px 10px;
+    position: relative;
+    z-index: 0;
+    cursor: pointer;
+    font-family: Comfortaa;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+div.topBotomBordersOut .menu:before, div.topBotomBordersOut .menu:after
+{
+    position: absolute;
+    left: 0px;
+    width: 100%;
+    height: 2px;
+    background: #FFF;
+    content: "";
+    opacity: 0;
+    transition: all 0.3s;
+}
+
+div.topBotomBordersOut .menu:before
+{
+    top: 0px;
+    transform: translateY(10px);
+}
+
+div.topBotomBordersOut .menu:after
+{
+    bottom: 0px;
+    transform: translateY(-10px);
+}
+
+div.topBotomBordersOut .menu:hover:before, div.topBotomBordersOut .menu:hover:after
+{
+    opacity: 1;
+    transform: translateY(0px);
+
+}
+
+/* Top and Bottom borders come in */
+div.topBotomBordersIn .menu:before, div.topBotomBordersIn .menu:after
+{
+    position: absolute;
+    left: 0px;
+    width: 100%;
+    height: 2px;
+    background: #FFF;
+    content: "";
+    opacity: 0;
+    transition: all 0.3s;
+}
+
+div.topBotomBordersIn .menu:before
+{
+    top: 0px;
+    transform: translateY(-10px);
+}
+
+div.topBotomBordersIn .menu:after
+{
+    bottom: 0px;
+    transform: translateY(10px);
+}
+
+div.topBotomBordersIn .menu:hover:before, div.topBotomBordersIn .menu:hover:after
+{
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+/* Top border go down and Left border appears */
+div.topLeftBorders .menu:before
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 2px;
+    height: 0px;
+    background: #FFF;
+    content: "";
+    opacity: 1;
+    transition: all 0.3s;
+}
+
+div.topLeftBorders .menu:after
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 2px;
+    background: #FFF;
+    content: "";
+    opacity: 1;
+    transition: all 0.3s;
+}
+
+div.topLeftBorders .menu:hover:before
+{
+    height: 100%;
+}
+
+div.topLeftBorders .menu:hover:after
+{
+    opacity: 0;
+    top: 100%;
+}
+.teal{
+    padding: 2rem;
+
+}
+
+div.borderYtoX .menu:before, div.borderYtoX .menu:after
+{
+    position: absolute;
+    opacity: 0.5;
+    height: 100%;
+    width: 2px;
+    content: '';
+    background: #FFF;
+    transition: all 0.3s;
+}
+
+div.borderYtoX .menu:before
+{
+    left: 0px;
+    top: 0px;
+}
+
+div.borderYtoX .menu:after
+{
+    right: 0px;
+    bottom: 0px;
+}
+
+div.borderYtoX .menu:hover:before, div.borderYtoX .menu:hover:after
+{
+    opacity: 1;
+    height: 2px;
+    width: 100%;
+
+}
+ul{
+    list-style: none;
+}
+ul li {
+    float: left;
+    width: 162px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+}
+
+
+
+ul li ul li {
+    display: none;
+    position: center;
+}
+ul li:hover ul li {
+    display: block;
+}
+
+ul li a:hover{
+    color: #3a4972;
+}
+.sousmenuH{
+    margin-left: -2rem;
+}
+hr{
+    background: #3E63AB;
+    height: 2px;
+    border-style: none;
+    margin: 2% 0
+}
+/* Basic styles */
+
+
+
+
+
+
+
+/*bouton2*/
+
+.bouton2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn {
+    background: #cad4d4;
+    height: 50px;
+    min-width: 150px;
+    border: none;
+    border-radius: 10px;
+    position: relative;
+    transition: 1s;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding-top: 5px;
+}
+.textebouton{
+    font-family: Comfortaa;
+    font-size: 2rem;
+    color: black;
+}
+
+#btn #circle {
+    width: 5px;
+    height: 5px;
+    background: transparent;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    overflow: hidden;
+    transition: 500ms;
+}
+
+.noselect {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#btn:hover {
+    background: transparent;
+}
+
+#btn:hover #circle {
+    height: 50px;
+    width: 460px;
+    left: 0;
+    border-radius: 0;
+    border-bottom: 2px solid #eee;
+}
+
+
+/**bouton test*/
+#btntest{
+    background: #3E63AB;
+    height: 50px;
+    min-width: 150px;
+    border: none;
+    border-radius: 10px;
+    color:black;
+    font-size: 30px;
+    font-family: Montserrat-Thin;
+    position: relative;
+    transition: 1s;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding-top: 5px;
+}
+
+#btntest #circle {
+    width: 5px;
+    height: 5px;
+    background: transparent;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    overflow: hidden;
+    transition: 500ms;
+}
+#btntest:hover {
+    background: transparent;
+}
+
+#btntest:hover #circle {
+    height: 50px;
+    width: 280px;
+    left: 0;
+    border-radius: 0;
+    border-bottom: 2px solid black;
+}
+
+/** footer**/
+footer{
+    background-color: #2b2b2b;
+    padding-top: 5rem;
+    padding-bottom: 6rem;
+}
+.joindre{
+    word-spacing: 9.5em;
+    font-size: 2rem;
+    font-family: Montserrat-Thin;
+    padding-top: 0;
+    color: white;
+}
+
+
+ /** Menu cellulaire **/
+:root {
+    --speed: 0.85;
+    --primary: #fff;
+    --size: 30;
+    --ease: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+main {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    -ms-scroll-snap-type: y mandatory;
+    scroll-snap-type: y mandatory;
+}
+
+.mu {
+    position: fixed;
+    z-index: 999;
+}
+.mu__toggle {
+    opacity: 0;
+    position: absolute;
+}
+.mu__toggle:checked ~ .mu__content .mu__item {
+    --active-x: var(--x);
+    --active-y: var(--y);
+    --scale: 1;
+}
+.mu__toggle:checked ~ .mu__toggle-label:not(.mu__toggle-label--closer) {
+    --clip: circle(1000% at 0% 0%);
+    height: 100vh;
+    width: 100vw;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+.mu__toggle:checked ~ .mu__toggle-label .mu__icon:nth-of-type(1) {
+    --scale: 0;
+}
+.mu__toggle:checked ~ .mu__toggle-label .mu__icon:nth-of-type(2) {
+    --scale: 1;
+}
+.mu__toggle-label {
+    cursor: pointer;
+    height: calc(var(--size, 20) * 0.5vmin);
+    width: calc(var(--size, 20) * 0.5vmin);
+    display: block;
+    --clip: circle(100% at 0% 0%);
+    -webkit-clip-path: var(--clip);
+    clip-path: var(--clip);
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: backdrop-filter calc(var(--speed, 1) * 1s) var(--ease), clip-path 0s, -webkit-clip-path 0s;
+}
+.mu__toggle-label--closer {
+    z-index: 3;
+    --scale: 0;
+    background: #3E63AB;
+}
+.mu__icon {
+    --scale: 1;
+    height: calc(var(--size, 20) * 0.25vmin);
+    width: calc(var(--size, 20) * 0.25vmin);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-70%, -70%) scale(var(--scale, 1));
+    transform: translate(-70%, -70%) scale(var(--scale, 1));
+    fill: var(--primary);
+    -webkit-transition: all calc(var(--speed, 1) * 1s) var(--ease);
+    transition: all calc(var(--speed, 1) * 1s) var(--ease);
+}
+.mu__icon:nth-of-type(2) {
+    --scale: 0;
+}
+.mu__content {
+    background: hsl(var(--hue, 0), 50%, 50%);
+    margin: 0;
+    display: block;
+    list-style-type: none;
+    z-index: -1;
+    -webkit-filter: url("#goo");
+    filter: url("#goo");
+    position: absolute;
+    top: 0;
+    height: 0;
+    width: 0;
+    left: 0;
+    z-index: 2;
+}
+.mu__content:after {
+    background: hsl(var(--hue, 0), 50%, 50%);
+    content: '';
+    border-radius: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    position: absolute;
+    height: calc(var(--size, 20) * 1vmin);
+    width: calc(var(--size, 20) * 1vmin);
+    top: 0;
+    left: 0;
+}
+.mu__item {
+    font-family: Montserrat-Thin;
+    background: hsl(var(--hue, 0), 50%, 50%);
+    border-radius: 50%;
+    cursor: pointer;
+    display: -webkit-box;
+    display: flex;
+    list-style-type: none;
+    font-size: 1rem;
+    height: calc(var(--size, 20) * 1vmin);
+    left: calc(var(--active-x, 0) * 1vw);
+    overflow: hidden;
+    place-items: center;
+    position: absolute;
+    text-align: center;
+    top: calc(var(--active-y, 0) * 1vh);
+    -webkit-transform: translate(-50%, -50%) scale(var(--scale, 0.75));
+    transform: translate(-50%, -50%) scale(var(--scale, 0.75));
+    -webkit-transition: all calc(var(--speed, 1) * 1s) calc(var(--delay, 0) * 1s) var(--ease);
+    transition: all calc(var(--speed, 1) * 1s) calc(var(--delay, 0) * 1s) var(--ease);
+    width: calc(var(--size, 20) * 1vmin);
+}
+@media (min-width: 768px) {
+    .mu__item {
+        font-size: 3rem;
+    }
+}
+.mu__item:nth-of-type(1) {
+    --delay: 0.1;
+    --x: 35;
+    --y: 35;
+}
+.mu__item:nth-of-type(2) {
+    --delay: 0.2;
+    --x: 65;
+    --y: 35;
+}
+.mu__item:nth-of-type(3) {
+    --delay: 0.3;
+    --x: 35;
+    --y: 65;
+}
+.mu__item:nth-of-type(4) {
+    --delay: 0.4;
+    --x: 65;
+    --y: 65;
+}
+.mu__link {
+    -webkit-box-align: center;
+    align-items: center;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    display: -webkit-box;
+    display: flex;
+    -webkit-box-pack: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    background: #3E63AB;
+}
+.mu__link:hover {
+    text-decoration: underline;
+}
+
+.mu__toggle:checked ~ .mu__toggle-label:not(.mu__toggle-label--closer) {
+    background: rgba(22, 68, 128, .32);
+    -webkit-backdrop-filter: blur(22px) saturate(130%);
+    backdrop-filter: blur(22px) saturate(130%);
+}
+
+.mu__toggle-label--closer {
+    border: 1px solid rgba(255, 255, 255, .7);
+    background: rgba(212, 235, 255, .24);
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, .8), 0 8px 24px rgba(5, 23, 49, .24);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+}
+
+.mu__content {
+    background: transparent;
+    -webkit-filter: none;
+    filter: none;
+}
+
+.mu__content:after {
+    border: 1px solid rgba(255, 255, 255, .62);
+    background: rgba(212, 235, 255, .2);
+    box-shadow: inset 0 1px 3px rgba(255, 255, 255, .8), 0 8px 24px rgba(5, 23, 49, .2);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+}
+
+.mu__item {
+    border: 1px solid rgba(242, 249, 255, .72);
+    background:
+        radial-gradient(130% 90% at 28% 12%, rgba(255, 255, 255, .34), rgba(255, 255, 255, .08) 36%, transparent 62%),
+        linear-gradient(145deg, rgba(180, 218, 255, .24), rgba(64, 126, 194, .16));
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, .82),
+        inset 0 -10px 24px rgba(72, 134, 205, .18),
+        0 12px 30px rgba(2, 16, 38, .24);
+    -webkit-backdrop-filter: blur(22px) saturate(145%);
+    backdrop-filter: blur(22px) saturate(145%);
+}
+
+.mu__item::before {
+    position: absolute;
+    top: 7%;
+    left: 16%;
+    width: 68%;
+    height: 24%;
+    border-radius: 50%;
+    content: "";
+    background: linear-gradient(180deg, rgba(255, 255, 255, .6), rgba(255, 255, 255, 0));
+    filter: blur(5px);
+    pointer-events: none;
+}
+
+.mu__item::after {
+    display: none;
+}
+
+.mu__link {
+    position: relative;
+    z-index: 1;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: clamp(17px, 4vw, 21px);
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 0 8px rgba(5, 23, 49, .85);
+    background: transparent;
+}
+
+.mu__link:hover {
+    text-decoration: none;
+}
+
+.mu__link:focus-visible {
+    outline: 2px solid rgba(255, 255, 255, .95);
+    outline-offset: -6px;
+}
+
+/* Logo DIAM OPTIC - proportions originales */
+.logo {
+    width: 230px;
+    height: auto;
+    max-height: 110px;
+    object-fit: contain;
+}
+
+/* =====================================
+   DIAM OPTIC - CORRECTION MENU DESKTOP
+   Conservation de l'animation originale
+===================================== */
+
+#menu-deroulant {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+#menu-deroulant > li {
+    float: none;
+    width: auto;
+    height: auto;
+    line-height: normal;
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+#menu-deroulant > li > a.menu {
+    display: block;
+    white-space: nowrap;
+    padding: 10px 12px;
+    margin: 0;
+    line-height: 1.4;
+    font-size: 16px;
+}
+
+/* Ajustement des séparateurs animés */
+div.borderYtoX .menu:before,
+div.borderYtoX .menu:after {
+    height: 100%;
+    width: 2px;
+    transition: all 0.3s ease;
+}
+
+div.borderYtoX .menu:hover:before,
+div.borderYtoX .menu:hover:after {
+    height: 2px;
+    width: 100%;
+}
+/* =================================
+   ANIMATION DU TITRE DIAM OPTIC
+   Conservation de l'animation originale
+================================= */
+
+.titreanimer .text {
+    white-space: nowrap;
+}
+
+.titreanimer .text:last-of-type {
+    width: 0;
+    animation: revealDiam 7s infinite;
+}
+
+.titreanimer .text:last-of-type span {
+    display: inline-block;
+    white-space: nowrap;
+    margin-left: -220px;
+    animation: slideinDiam 7s infinite;
+}
+
+/* Glissement du mot OPTIC */
+@keyframes slideinDiam {
+    0% {
+        margin-left: -220px;
+    }
+    20% {
+        margin-left: -220px;
+    }
+    35% {
+        margin-left: 0;
+    }
+    100% {
+        margin-left: 0;
+    }
+}
+
+/* Révélation progressive du mot OPTIC */
+@keyframes revealDiam {
+    0% {
+        opacity: 0;
+        width: 0;
+    }
+    20% {
+        opacity: 1;
+        width: 0;
+    }
+    30% {
+        width: 220px;
+    }
+    80% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        width: 240px;
+    }
+}
+.slogan-diam {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 25px 0 0 0;
+    padding: 0;
+    color: #D5B13B;
+    font-family: Comfortaa, sans-serif;
+    font-size: 22px;
+    line-height: 1.6;
+    white-space: normal;
+    overflow: visible;
+    text-align: left;
+    position: relative;
+    z-index: 10;
+}
+/* LIQUID GLASS - DIAM OPTIC */
+
+.btn-glass {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 270px;
+    padding: 18px 38px;
+
+    color: #ffffff;
+    font-family: Comfortaa, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+
+    background:
+        linear-gradient(135deg,
+            rgba(255,255,255,0.30),
+            rgba(20,45,85,0.65) 35%,
+            rgba(8,24,50,0.85) 70%,
+            rgba(213,177,59,0.25)
+        );
+
+    border: 1px solid rgba(220,190,110,0.85);
+    border-radius: 50px;
+
+    box-shadow:
+        inset 0 2px 5px rgba(255,255,255,0.65),
+        inset 0 -5px 10px rgba(0,0,0,0.35),
+        0 8px 18px rgba(0,0,0,0.4),
+        0 0 12px rgba(213,177,59,0.25);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    overflow: hidden;
+    transition: all 0.45s ease;
+}
+
+
+/* =================================
+   DIAM OPTIC - LIQUID GLASS BUTTON
+================================= */
+
+.btn-glass {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 270px;
+    padding: 19px 38px;
+
+    color: #ffffff;
+    font-family: Comfortaa, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(75, 115, 165, 0.65),
+        rgba(12, 35, 72, 0.92) 55%,
+        rgba(5, 18, 40, 0.95)
+    );
+
+    border: 1px solid rgba(218, 185, 91, 0.9);
+
+    box-shadow:
+        inset 0 2px 5px rgba(255,255,255,0.65),
+        inset 0 -5px 12px rgba(0,0,0,0.55),
+        0 0 8px rgba(30, 145, 255, 0.9),
+        0 0 20px rgba(30, 145, 255, 0.55),
+        0 0 32px rgba(30, 145, 255, 0.25),
+        0 8px 18px rgba(0,0,0,0.5);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+/* Reflet de verre sur la partie supérieure */
+.btn-glass::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 2px;
+    left: 12%;
+    width: 76%;
+    height: 40%;
+
+    border-radius: 50px;
+    background: linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.35),
+        rgba(255,255,255,0.02)
+    );
+    filter: blur(3px);
+    pointer-events: none;
+}
+
+/* Lumière qui traverse le bouton */
+.btn-glass::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: -20%;
+    left: -130%;
+    width: 65%;
+    height: 140%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.65),
+        rgba(70,180,255,0.35),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: left 0.75s ease;
+    pointer-events: none;
+}
+
+/* Survol */
+.btn-glass:hover {
+    color: #ffffff;
+    text-decoration: none;
+    transform: translateY(-4px);
+
+    border-color: #F0D17A;
+
+    box-shadow:
+        inset 0 2px 8px rgba(255,255,255,0.75),
+        0 0 12px rgba(30,145,255,1),
+        0 0 28px rgba(30,145,255,0.85),
+        0 0 45px rgba(30,145,255,0.45),
+        0 10px 25px rgba(0,0,0,0.5);
+}
+
+.btn-glass:hover::before {
+    left: 150%;
+}
+/* Aligner le bouton avec le texte */
+.data-container {
+    display: flex;
+    justify-content: flex-start !important;
+    align-items: center;
+    padding-left: 24px;
+    padding-top: 5rem;
+}
+
+
+/* ==========================================
+   DIAM OPTIC - NUPOLAR PREMIUM SECTION
+========================================== */
+
+.nupolar-section {
+    padding: 55px 0;
+    background: #fff;
+}
+
+.nupolar-section .nupolar-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 35px 38px 65px;
+    border-radius: 28px;
+
+    background:
+        radial-gradient(ellipse at 20% 45%,
+        rgba(0, 132, 255, .20), transparent 45%),
+        radial-gradient(ellipse at 80% 85%,
+        rgba(0, 132, 255, .20), transparent 40%),
+        linear-gradient(125deg,
+        #071c35, #092b4d 55%, #06182e);
+
+    box-shadow: 0 15px 45px rgba(3, 24, 48, .18);
+}
+
+/* VAGUE LUMINEUSE */
+
+.nupolar-section .nupolar-panel::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -95px;
+    left: -5%;
+    width: 110%;
+    height: 140px;
+
+    border-top: 2px solid #078fe5;
+    border-radius: 50%;
+
+    box-shadow:
+        0 -5px 15px rgba(0, 160, 255, .55),
+        0 -12px 25px rgba(0, 130, 255, .20);
+
+    transform: rotate(-3deg);
+    pointer-events: none;
+}
+
+/* TITRE */
+
+.nupolar-section .nupolar-heading {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.nupolar-section .nupolar-eyebrow {
+    display: block;
+    color: #e5bd68;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.nupolar-section .nupolar-heading h2 {
+    color: #fff;
+    font-family: Comfortaa, sans-serif;
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.nupolar-section .nupolar-heading h2 strong {
+    font-weight: 700;
+}
+
+.nupolar-section .nupolar-heading h2 span {
+    font-weight: 300;
+}
+
+.nupolar-section .nupolar-line {
+    width: 75%;
+    max-width: 650px;
+    height: 1px;
+    margin: 17px auto 12px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d9b45d,
+        #fff,
+        #d9b45d,
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(0, 174, 255, .7);
+}
+
+.nupolar-section .nupolar-subtitle {
+    color: #dce7f4;
+    font-family: Comfortaa, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* CONTENU */
+
+.nupolar-section .nupolar-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* IMAGE */
+
+.nupolar-section .nupolar-image-column {
+    padding: 12px;
+}
+
+.nupolar-section .nupolar-image-card {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    border-radius: 20px;
+
+    border: 1px solid rgba(70, 190, 255, .8);
+
+    box-shadow:
+        0 0 12px rgba(0, 177, 255, .65),
+        0 0 25px rgba(0, 135, 255, .25);
+
+    transition: box-shadow .4s ease;
+}
+
+.nupolar-section .nupolar-image-card:hover {
+    box-shadow:
+        0 0 18px rgba(0, 190, 255, .9),
+        0 0 35px rgba(0, 135, 255, .45);
+}
+
+.nupolar-section .nupolar-image-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+/* TEXTE */
+
+.nupolar-section .nupolar-text-column {
+    padding: 15px 25px;
+    text-align: left;
+}
+
+.nupolar-section .nupolar-small-title {
+    display: block;
+    color: #e6c36f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.nupolar-section .nupolar-text-column h3 {
+    color: #fff;
+    font-family: Comfortaa, sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: left;
+    margin: 0 0 18px;
+}
+
+.nupolar-section .nupolar-description {
+    color: #d6e2ef;
+    font-family: Comfortaa, sans-serif;
+    font-size: 14px;
+    line-height: 1.85;
+    text-align: left;
+    margin: 0 0 28px;
+}
+
+/* AVANTAGES */
+
+.nupolar-section .nupolar-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    align-items: start;
+}
+
+.nupolar-section .nupolar-benefit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    min-width: 0;
+    padding: 0 8px;
+
+    border-right: 1px solid rgba(255,255,255,.18);
+}
+
+.nupolar-section .nupolar-benefit:last-child {
+    border-right: none;
+}
+
+/* ICÔNES */
+
+.nupolar-section .nupolar-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+
+    margin: 0 auto 12px;
+    border-radius: 18px;
+
+    color: #f3c94e;
+
+    background: linear-gradient(
+        145deg,
+        #183b5c,
+        #071b32
+    );
+
+    border: 1px solid rgba(174, 215, 255, .55);
+
+    box-shadow:
+        inset 0 0 12px rgba(130, 190, 255, .2),
+        0 0 12px rgba(0, 135, 255, .2);
+
+    transition: .3s ease;
+}
+
+/* Correction Font Awesome */
+
+.nupolar-section .nupolar-icon i {
+    color: #f3c94e;
+    font-size: 25px !important;
+    line-height: 1;
+}
+
+.nupolar-section .nupolar-benefit:hover .nupolar-icon {
+    border-color: #e6c36f;
+    box-shadow: 0 0 18px rgba(230, 195, 111, .4);
+    transform: translateY(-4px);
+}
+
+.nupolar-section .nupolar-benefit h4 {
+    color: #fff;
+    font-family: Comfortaa, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    margin: 0;
+}
+
+/* TABLETTES */
+
+@media (max-width: 991px) {
+
+    .nupolar-section .nupolar-panel {
+        padding: 30px 25px 55px;
+    }
+
+    .nupolar-section .nupolar-image-column {
+        margin-bottom: 25px;
+    }
+
+    .nupolar-section .nupolar-text-column {
+        padding: 15px 10px;
+    }
+}
+
+/* MOBILES */
+
+@media (max-width: 575px) {
+
+    .nupolar-section {
+        padding: 30px 12px;
+    }
+
+    .nupolar-section .nupolar-panel {
+        padding: 28px 14px 50px;
+        border-radius: 20px;
+    }
+
+    .nupolar-section .nupolar-heading h2 {
+        font-size: 20px;
+    }
+
+    .nupolar-section .nupolar-heading h2 span {
+        display: block;
+        font-size: 14px;
+    }
+
+    .nupolar-section .nupolar-subtitle {
+        font-size: 14px;
+    }
+
+    .nupolar-section .nupolar-image-column {
+        padding: 5px;
+    }
+
+    .nupolar-section .nupolar-text-column h3 {
+        font-size: 21px;
+    }
+
+    .nupolar-section .nupolar-description {
+        font-size: 13px;
+    }
+
+    .nupolar-section .nupolar-benefit {
+        padding: 0 3px;
+    }
+
+    .nupolar-section .nupolar-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+    }
+
+    .nupolar-section .nupolar-icon i {
+        font-size: 20px !important;
+    }
+
+    .nupolar-section .nupolar-benefit h4 {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================
+   DIAM OPTIC - DARK GLASSMORPHISM
+========================================= */
+
+.stats-diam {
+    padding: 75px 5%;
+    background: #f5f5f7;
+    overflow: hidden;
+}
+
+/* Grand panneau bleu nuit */
+
+
+/* Fond uniforme de toute la section */
+.stats-diam {
+    padding: 75px 5%;
+    background: #0b1c32;
+    overflow: hidden;
+}
+
+/* Panneau intérieur : même couleur, sans dégradé */
+.stats-diam > .container-fluid {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 65px 45px 75px;
+    background: #0b1c32;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* Titre */
+
+.stats-diam-titre {
+    color: #f3f2f7;
+    text-align: center;
+    font-size: clamp(36px, 5vw, 65px);
+    font-weight: 700;
+    font-style: italic;
+    margin-bottom: 95px;
+}
+
+/* Grille */
+
+.stats-diam-grille {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Cartes en verre fumé */
+
+.stats-diam-carte {
+    min-height: 335px;
+    padding: 45px 20px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.035);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(220, 225, 245, 0.32);
+    border-radius: 23px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255,255,255,0.12),
+        0 15px 35px rgba(0,0,0,0.25);
+
+    transition: transform 0.4s ease,
+                border-color 0.4s ease;
+}
+
+
+
+
+
+/* =====================================
+   DIAM OPTIC - FROSTED GLASS PREMIUM
+===================================== */
+
+.stats-diam-carte {
+    min-height: 335px;
+    padding: 45px 20px;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    /* Verre glacé */
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.13),
+            rgba(255, 255, 255, 0.035) 45%,
+            rgba(160, 190, 225, 0.09)
+        );
+
+    backdrop-filter: blur(30px) saturate(145%);
+    -webkit-backdrop-filter: blur(30px) saturate(145%);
+
+    border: 1px solid rgba(220, 235, 255, 0.30);
+    border-radius: 25px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.38),
+        inset 1px 0 2px rgba(255, 255, 255, 0.12),
+        inset 0 -12px 25px rgba(0, 0, 0, 0.10),
+        0 15px 35px rgba(0, 0, 0, 0.16);
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Reflet glacé en haut de la carte */
+
+.stats-diam-carte::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.025),
+        transparent
+    );
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Reflet lumineux discret sur le contour */
+
+.stats-diam-carte::after {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    border-radius: 24px;
+
+    background: linear-gradient(
+        125deg,
+        rgba(255, 255, 255, 0.18),
+        transparent 30%,
+        transparent 70%,
+        rgba(255, 255, 255, 0.07)
+    );
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Contenu au-dessus des reflets */
+
+.stats-diam-carte > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Icônes dorées */
+
+.stats-diam-carte > i {
+    font-size: 48px;
+    color: #e8c65e;
+    margin-bottom: 28px;
+    text-shadow: 0 0 18px rgba(232, 198, 94, 0.25);
+}
+
+/* Chiffres */
+
+.stats-diam-chiffre {
+    color: #ffffff;
+    font-size: clamp(38px, 4vw, 62px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+/* Descriptions */
+
+.stats-diam-carte h3 {
+    color: #e0e7f3;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Survol */
+
+.stats-diam-carte:hover {
+    transform: translateY(-8px);
+    border-color: rgba(230, 240, 255, 0.65);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 255, 255, 0.45),
+        0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Contenu au-dessus des sphères */
+
+.stats-diam-carte > * {
+    position: relative;
+    z-index: 2;
+}
+
+.stats-diam-carte > i {
+    font-size: 48px;
+    color: #e8c65e;
+    margin-bottom: 28px;
+    text-shadow: 0 0 18px rgba(232,198,94,0.35);
+}
+
+.stats-diam-chiffre {
+    color: #ffffff;
+    font-size: clamp(38px, 4vw, 62px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-shadow: 0 0 18px rgba(255,255,255,0.12);
+}
+
+.stats-diam-carte h3 {
+    color: #d8dce8;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Survol */
+
+.stats-diam-carte:hover {
+    transform: translateY(-8px);
+    border-color: rgba(232,198,94,0.65);
+}
+
+/* Tablettes */
+
+@media (max-width: 991px) {
+    .stats-diam-grille {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Mobiles */
+
+@media (max-width: 575px) {
+    .stats-diam {
+        padding: 35px 12px;
+    }
+
+    .stats-diam > .container-fluid {
+        padding: 45px 20px;
+    }
+
+    .stats-diam-grille {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .stats-diam-titre {
+        margin-bottom: 55px;
+    }
+
+    .stats-diam-carte {
+        min-height: 270px;
+    }
+}
+/* Titres Montserrat Light */
+
+.stats-diam-titre {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 300 !important;
+    font-size: clamp(38px, 5vw, 65px);
+    letter-spacing: 1px;
+}
+
+.stats-diam-carte h3 {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 500 !important;
+}
+
+/* =========================================
+   MOT DU PROPRIETAIRE - DIAM OPTIC
+========================================= */
+
+
+/* SECTION MOT DU PROPRIETAIRE */
+
+.mot-proprietaire {
+    position: relative;
+    width: 100%;
+    min-height: 620px;
+    height: 75vh;
+    max-height: 780px;
+    overflow: hidden;
+
+    /* Pas de coins arrondis */
+    border-radius: 0 !important;
+
+    background: #171717;
+    isolation: isolate;
+}
+
+/* IMAGE : placée au premier niveau */
+
+.mot-proprietaire-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+
+    z-index: 0;
+    display: block;
+}
+
+/* Voile sombre transparent */
+
+.mot-proprietaire-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(10, 10, 13, 0.88) 0%,
+        rgba(10, 10, 13, 0.68) 35%,
+        rgba(10, 10, 13, 0.20) 68%,
+        rgba(10, 10, 13, 0.05) 100%
+    );
+}
+
+/* TEXTE AU-DESSUS DE LA PHOTO */
+
+.mot-proprietaire-contenu {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+    min-height: 620px;
+
+    padding: 70px 8%;
+}
+
+.mot-proprietaire-texte {
+    width: 53%;
+    max-width: 680px;
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .mot-proprietaire {
+        min-height: 650px;
+        height: auto;
+    }
+
+    .mot-proprietaire-image {
+        object-position: 65% center;
+    }
+
+    .mot-proprietaire-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(10, 10, 13, 0.10),
+            rgba(10, 10, 13, 0.95)
+        );
+    }
+
+    .mot-proprietaire-contenu {
+        min-height: 650px;
+        align-items: flex-end;
+        padding: 35px 25px;
+    }
+
+    .mot-proprietaire-texte {
+        width: 100%;
+    }
+}
+
+/* TYPOGRAPHIE ELEGANTE - MOT DU PROPRIETAIRE */
+
+.mot-proprietaire-surtitre {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: #d8bd72;
+}
+
+/* Titre manuscrit */
+
+.mot-proprietaire-texte h2 {
+    font-family: 'Allura', cursive !important;
+    font-size: clamp(65px, 7vw, 100px);
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.05;
+    letter-spacing: 0;
+    margin-bottom: 25px;
+}
+
+/* Citation élégante */
+
+.mot-proprietaire-citation {
+    font-family: 'Playfair Display', serif !important;
+    font-size: clamp(27px, 3vw, 39px);
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+.mot-proprietaire-citation span {
+    color: #d8bd72;
+}
+
+/* Signature */
+
+.mot-proprietaire-signature {
+    font-family: 'Allura', cursive !important;
+    font-size: 38px;
+    color: #ffffff;
+    margin-top: 25px;
+}
+
+.mot-proprietaire-signature span {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #d8bd72;
+}
