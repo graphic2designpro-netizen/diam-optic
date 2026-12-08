@@ -117,6 +117,7 @@
 }
 
 .diam-chatbot__message p {
+    color: var(--chat-ink);
     margin: 0;
 }
 

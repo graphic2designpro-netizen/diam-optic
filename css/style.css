@@ -169,6 +169,14 @@ p{
     padding-top: 3rem;
     padding-bottom: 3rem;
 }
+.nouveauter p{
+    color: #333;
+    text-align: left;
+}
+.nouveauter h3{
+    color: #3E63AB;
+    text-align: left;
+}
 .blokbleu{
     background-color: #2c3242;
     margin-top: 5rem;
