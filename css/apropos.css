@@ -393,13 +393,17 @@
     }
 
     .about-hero-photo::before {
-        background: linear-gradient(90deg, rgba(7, 24, 45, .92), rgba(7, 24, 45, .68) 58%, rgba(7, 24, 45, .42));
+        background: linear-gradient(180deg, rgba(7, 24, 45, .3), rgba(7, 24, 45, .42) 58%, rgba(7, 24, 45, .72));
     }
 
     .about-hero-photo figcaption {
-        right: 4%;
-        bottom: 4%;
-        width: 80%;
+        right: 16px;
+        bottom: 14px;
+        left: 16px;
+        width: auto;
+        padding: 8px 0 0;
+        text-align: left;
+        text-shadow: 0 1px 8px rgba(0, 0, 0, .9);
     }
 
     .about-next-generation .about-family-photo {
@@ -431,11 +435,21 @@
     }
 
     .about-hero {
-        padding: 120px 0 38px;
+        min-height: 480px;
+        padding: 120px 0 88px;
     }
 
     .about-hero h1 {
         letter-spacing: -1px;
+    }
+
+    .about-hero-copy {
+        text-shadow: 0 2px 10px rgba(3, 16, 30, .9);
+    }
+
+    .about-hero-photo img {
+        object-position: center 54%;
+        filter: brightness(1.12) saturate(1.08);
     }
 
     .about-story-card {

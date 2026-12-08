@@ -161,9 +161,11 @@
         }
 
         .dalto-info p {
+            margin-left: 0;
             color: #c6d0dc;
             font-size: 14px;
             line-height: 2;
+            text-align: left;
         }
 
         .dalto-card {
@@ -180,10 +182,16 @@
             font-size: 19px;
             font-weight: 500;
             margin-bottom: 18px;
+            text-align: left;
         }
 
         .dalto-card h3 span {
             color: #d6b477;
+        }
+
+        .dalto-card p {
+            margin-left: 0;
+            text-align: left;
         }
 
         .dalto-cta {
@@ -275,6 +283,8 @@
         }
     </style>
     <link rel="stylesheet" href="css/site-buttons.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <script src="chatbot.js" defer></script>
 </head>
 
 <body>
@@ -340,10 +350,11 @@
 
                     <p class="dalto-intro">
                         Le daltonisme, également appelé dyschromatopsie,
-                        est une particularité de la vision qui affecte
-                        la perception et la distinction de certaines couleurs.
-                        Découvrez comment fonctionne cette perception
-                        et explorez notre test indicatif.
+                        est un trouble de la vision des couleurs qui rend
+                        certaines teintes difficiles à distinguer.
+                        Découvrez son origine, ses différentes formes et ses
+                        effets sur la perception visuelle à travers notre
+                        présentation et notre test indicatif.
                     </p>
                 </div>
             </div>
@@ -354,19 +365,26 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-5 mb-4 mb-lg-0">
-                    <h2>Comment les personnes daltoniennes <span>voient-elles ?</span></h2>
+                    <h2>Comment les personnes daltoniennes <span>perçoivent-elles les couleurs ?</span></h2>
 
                     <p>
-                        La rétine, située au fond de l'œil, contient des cellules
-                        spécialisées appelées cônes. Elles participent à la
-                        perception des couleurs.
+                        La rétine, située au fond de l’œil, contient des cellules
+                        spécialisées appelées cônes, indispensables à la perception
+                        des couleurs.
                     </p>
 
                     <p>
-                        Il existe trois types de cônes, sensibles principalement
-                        au rouge, au vert et au bleu. Lorsqu'un type de cône
-                        présente une déficience, certaines couleurs peuvent
-                        devenir difficiles à distinguer.
+                        Il existe trois catégories de cônes, chacune étant sensible
+                        à une plage différente de longueurs d’onde correspondant
+                        aux couleurs rouge, verte et bleue.
+                    </p>
+
+                    <p>
+                        Lorsque l’un de ces systèmes présente une anomalie ou une
+                        sensibilité réduite, la perception de certaines couleurs est
+                        altérée. Les personnes concernées peuvent alors éprouver
+                        des difficultés à distinguer certaines teintes, notamment
+                        le rouge et le vert.
                     </p>
                 </div>
 
@@ -375,15 +393,15 @@
                         <h3>Quelles sont les <span>causes ?</span></h3>
 
                         <p>
-                            Le daltonisme est généralement d'origine génétique.
-                            Il est lié au fonctionnement des cellules
-                            photoréceptrices de la rétine.
+                            Dans la majorité des cas, le daltonisme est une
+                            particularité héréditaire, liée à des modifications
+                            génétiques qui affectent la vision des couleurs.
                         </p>
 
                         <p>
-                            Selon le type de déficience, la perception de
-                            certaines nuances, notamment entre le rouge
-                            et le vert, peut être différente.
+                            Plus rarement, il peut apparaître au cours de la vie
+                            à la suite de certaines maladies oculaires, d’affections
+                            générales ou de la prise de médicaments.
                         </p>
                     </div>
                 </div>
@@ -444,27 +462,8 @@
             </div>
 
 
-            <!-- CARTE 2 : NAVIGATION -->
-            <div class="footer-diam-card">
-
-                <span class="footer-diam-number">01</span>
-
-                <h3>Navigation</h3>
-
-                <ul class="footer-diam-links">
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="collections.html#lunettes-vue">Lunettes de vue</a></li>
-                    <li><a href="collections.html#lunettes-soleil">Lunettes de soleil</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-
-            </div>
-
-
-            <!-- CARTE 3 : CONTACT -->
+            <!-- CARTE 2 : CONTACT -->
             <div class="footer-diam-card footer-diam-contact">
-
-                <span class="footer-diam-number">02</span>
 
                 <h3>Nous joindre</h3>
 
@@ -502,13 +501,7 @@
 
                 </div>
 
-            </div>
-
-
-            <!-- CARTE 4 : SUIVEZ-NOUS -->
-            <div class="footer-diam-card footer-diam-social">
-
-                <span class="footer-diam-number">03</span>
+                <div class="footer-diam-social">
 
                 <h3>Restons connectés</h3>
 
@@ -548,6 +541,7 @@
                     <p>Dimanche : Fermé</p>
                 </div>
 
+                </div>
             </div>
 
         </div>

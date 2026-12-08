@@ -62,7 +62,6 @@
     <link rel="stylesheet" href="bootstrap-4.5.0-dist/css/bootstrap.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="carrousel-boutiques.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
     <link rel="icon" type="image/png" href="image/favicon-diam-optic.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -75,6 +74,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
     <link rel="stylesheet" href="css/contact.css">
     <link rel="stylesheet" href="css/site-buttons.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <script src="chatbot.js" defer></script>
+    <script src="contact-form.js" defer></script>
 </head>
 <body>
 <header>
@@ -228,10 +230,7 @@
         <div class="contact-form-intro">
             <span class="contact-eyebrow">UN MESSAGE À NOUS TRANSMETTRE ?</span>
             <h2>Nous sommes à votre écoute.</h2>
-            <p>
-                Remplissez le formulaire et partagez-nous votre demande.
-                Nous vous répondrons dans les meilleurs délais.
-            </p>
+            <p>Remplissez le formulaire pour préparer un message WhatsApp. Vous pourrez le vérifier et l’envoyer depuis WhatsApp.</p>
         </div>
 
         <form class="contact-form-card" id="diam-contact-form">
@@ -281,9 +280,11 @@
                           required></textarea>
             </div>
 
+            <p class="contact-form-note">Aucun message n’est envoyé automatiquement. WhatsApp s’ouvrira avec votre message prérempli ; vous devrez appuyer sur Envoyer dans l’application.</p>
             <button type="submit" class="contact-submit-button">
-                Envoyer mon message
+                Préparer mon message WhatsApp
             </button>
+            <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite" hidden></p>
         </form>
     </section>
 
@@ -298,39 +299,39 @@
         <div class="contact-stores-grid">
 
             <article class="contact-store-card">
-                <span class="contact-store-number">01</span>
                 <h3>Parcelles Assainies</h3>
                 <p>Unité 11, angle Mame Abdou</p>
+                <p class="contact-store-phone"><a href="tel:+221775755790">+221 77 575 57 90</a></p>
             </article>
 
             <article class="contact-store-card">
-                <span class="contact-store-number">02</span>
                 <h3>Golf Sud</h3>
                 <p>En face de l'Hôpital Dalal Diam</p>
+                <p class="contact-store-phone"><a href="tel:+221771089898">+221 77 108 98 98</a></p>
             </article>
 
             <article class="contact-store-card">
-                <span class="contact-store-number">03</span>
                 <h3>Sicap Baobab</h3>
                 <p>En face de l'arrêt BRT Liberté 1</p>
+                <p class="contact-store-phone"><a href="tel:+221781557979">+221 78 155 79 79</a></p>
             </article>
 
             <article class="contact-store-card">
-                <span class="contact-store-number">04</span>
                 <h3>Patte d'Oie Builders</h3>
                 <p>Côté Hôpital Nabil Choukair</p>
+                <p class="contact-store-phone"><a href="tel:+221774278888">+221 77 427 88 88</a></p>
             </article>
 
             <article class="contact-store-card">
-                <span class="contact-store-number">05</span>
                 <h3>Ouest Foire</h3>
                 <p>Tally Nak, 50 m avant la Brioche Dorée</p>
+                <p class="contact-store-phone"><a href="tel:+221773675858">+221 77 367 58 58</a></p>
             </article>
 
             <article class="contact-store-card">
-                <span class="contact-store-number">06</span>
                 <h3>Cité APIX</h3>
                 <p>VDN 3, rond-point Kébé</p>
+                <p class="contact-store-phone"><a href="tel:+221781322525">+221 78 132 25 25</a></p>
             </article>
 
         </div>
@@ -370,27 +371,8 @@
             </div>
 
 
-            <!-- CARTE 2 : NAVIGATION -->
-            <div class="footer-diam-card">
-
-                <span class="footer-diam-number">01</span>
-
-                <h3>Navigation</h3>
-
-                <ul class="footer-diam-links">
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="collections.html#lunettes-vue">Lunettes de vue</a></li>
-                    <li><a href="collections.html#lunettes-soleil">Lunettes de soleil</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-
-            </div>
-
-
-            <!-- CARTE 3 : CONTACT -->
+            <!-- CARTE 2 : CONTACT -->
             <div class="footer-diam-card footer-diam-contact">
-
-                <span class="footer-diam-number">02</span>
 
                 <h3>Nous joindre</h3>
 
@@ -428,13 +410,7 @@
 
                 </div>
 
-            </div>
-
-
-            <!-- CARTE 4 : SUIVEZ-NOUS -->
-            <div class="footer-diam-card footer-diam-social">
-
-                <span class="footer-diam-number">03</span>
+                <div class="footer-diam-social">
 
                 <h3>Restons connectés</h3>
 
@@ -474,6 +450,7 @@
                     <p>Dimanche : Fermé</p>
                 </div>
 
+                </div>
             </div>
 
         </div>

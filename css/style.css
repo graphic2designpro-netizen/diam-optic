@@ -14,7 +14,7 @@
 
 }
 @font-face {
-    src: url("../fonts/AbrilFatface-Regular");
+    src: url("../fonts/AbrilFatface-Regular.ttf") format("truetype");
     font-family: AbrilFatface-Regular;
 }
 

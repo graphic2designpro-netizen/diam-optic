@@ -2,44 +2,49 @@
 document.addEventListener("DOMContentLoaded", function () {
 
     const photosVue = [
-        "vue_01.webp",
-        "vue_02.webp",
-        "vue_03.JPG.webp",
-        "vue_04.JPG(1).jpeg",
-        "vue_05.JPG(1).jpeg",
-        "vue_06.JPG(1).jpeg",
-        "vue_07.JPG(1).jpeg",
-        "vue_08.JPG.jpeg",
-        "vue_09.JPG.jpeg",
-        "vue_10.JPG(1).jpeg",
-        "vue_11.JPG.jpeg",
-        "vue_12.JPG(1).jpeg",
-        "vue_13.webp",
-        "vue_14.webp"
+        "vue/vue_01_carre.jpg",
+        "vue/vue_02_carre.jpg",
+        "vue/vue_03.JPG_carre.jpg",
+        "vue/vue_04.JPG1_carre.jpg",
+        "vue/vue_05.JPG1_carre.jpg",
+        "vue/vue_06.JPG(1).jpg",
+        "vue/vue_07.JPG(1).jpg",
+        "vue/vue_08.JPG_carre.jpg",
+        "vue/vue_09.JPG_carre.jpg",
+        "vue/vue_10.JPG1_carre.jpg",
+        "vue/vue_11.JPG_carre.jpg",
+        "vue/vue_12.JPG1_carre.jpg",
+        "vue/vue_13_carre.jpg",
+        "vue/vue_14_carre.jpg",
+        "vue/vue_15.JPG_carre.jpg",
+        "vue/vue_16_carre.jpg",
+        "vue/vue_17_carre.jpg",
+        "vue/vue_18.JPG_carre.jpg",
+        "vue/vue_19.JPG_carre.jpg"
     ];
 
     const photosSoleil = [
-        "soleil_01.JPG.jpeg",
-        "soleil_02.JPG.webp",
-        "soleil_03.JPG.jpeg",
-        "soleil_04.JPG.jpeg",
-        "soleil_05.JPG.jpeg",
-        "soleil_06.JPG.jpeg",
-        "soleil_07.JPG.webp",
-        "soleil_08.JPG.jpeg",
-        "soleil_09.JPG.jpeg",
-        "soleil_10.JPG.jpeg",
-        "soleil_11.JPG.jpeg",
-        "soleil_12.JPG.jpeg",
-        "soleil_13.JPG.webp",
-        "soleil_14.JPG.jpeg",
-        "soleil_15.JPG.jpeg",
-        "soleil_16.JPG.jpeg",
-        "soleil_17.JPG.webp",
-        "soleil_18.JPG.webp"
+        "soleil/soleil_01.JPG.jpeg",
+        "soleil/soleil_02.JPG.webp",
+        "soleil/soleil_03.JPG.jpeg",
+        "soleil/soleil_04.JPG.jpeg",
+        "soleil/soleil_05.JPG.jpeg",
+        "soleil/soleil_06.JPG.jpeg",
+        "soleil/soleil_07.JPG.webp",
+        "soleil/soleil_08.JPG.jpeg",
+        "soleil/soleil_09.JPG.jpeg",
+        "soleil/soleil_10.JPG.jpeg",
+        "soleil/soleil_11.JPG.jpeg",
+        "soleil/soleil_12.JPG.jpeg",
+        "vue/soleil_13.JPG_carre.jpg",
+        "vue/soleil_14.JPG_carre.jpg",
+        "vue/soleil_15.JPG_carre.jpg",
+        "vue/soleil_16.JPG_carre.jpg",
+        "vue/soleil_17.JPG_carre.jpg",
+        "vue/soleil_18.JPG_carre.jpg"
     ];
 
-    function creerCarrousel(photos, dossier, identifiant, categorie) {
+    function creerCarrousel(photos, identifiant, categorie) {
 
         const galerie = document.getElementById(identifiant);
         if (!galerie) return;
@@ -56,9 +61,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const carte = document.createElement("article");
             carte.className = "collection-card";
+            carte.setAttribute("role", "button");
+            carte.setAttribute("tabindex", "0");
 
             const image = document.createElement("img");
-            image.src = "image/lunette/" + dossier + "/" + photo;
+            image.src = "image/lunette/" + photo;
             image.alt = categorie + " DIAM OPTIC " + (index + 1);
             image.loading = "lazy";
 
@@ -112,9 +119,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 carte.classList.toggle("is-active", position === 0);
 
+                if (position !== 0) carte.classList.remove("is-zoomed");
+
+                const estMasquee = Math.abs(position) > 2;
+                const estZoomee = carte.classList.contains("is-zoomed");
+                carte.setAttribute("aria-hidden", estMasquee ? "true" : "false");
+                carte.setAttribute("tabindex", estMasquee ? "-1" : "0");
+                carte.setAttribute("aria-pressed", estZoomee ? "true" : "false");
                 carte.setAttribute(
-                    "aria-hidden",
-                    Math.abs(position) > 2 ? "true" : "false"
+                    "aria-label",
+                    (estZoomee ? "Réduire " : "Afficher et agrandir ") +
+                    categorie +
+                    " " +
+                    (index + 1)
                 );
             });
 
@@ -136,8 +153,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
         cartes.forEach(function (carte, index) {
             carte.addEventListener("click", function () {
+                const etaitZoomee = carte.classList.contains("is-zoomed");
+                cartes.forEach(function (autreCarte) {
+                    autreCarte.classList.remove("is-zoomed");
+                });
                 indexActuel = index;
+                if (!etaitZoomee) carte.classList.add("is-zoomed");
                 afficherCartes();
+            });
+
+            carte.addEventListener("keydown", function (event) {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    carte.click();
+                }
             });
         });
 
@@ -146,14 +175,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     creerCarrousel(
         photosVue,
-        "vue",
         "vue-gallery",
         "Lunettes de vue"
     );
 
     creerCarrousel(
         photosSoleil,
-        "soleil",
         "soleil-gallery",
         "Lunettes de soleil"
     );

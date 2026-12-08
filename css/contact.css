@@ -755,6 +755,24 @@ main.contact-page {
     cursor: pointer;
 }
 
+.contact-page .contact-form-note,
+.contact-page .contact-form-status {
+    color: #e8f1f9;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.contact-page .contact-form-status {
+    margin: 16px 0 0;
+}
+
+.contact-page .contact-form-status a {
+    color: #fff;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
 
 /* ==========================================================
    7. LES SIX BOUTIQUES — CARTES EN VERRE GLACÉ
@@ -789,6 +807,7 @@ main.contact-page {
     padding: 28px;
 
     overflow: hidden;
+    text-align: left;
 
     color: var(--contact-text);
 
@@ -856,20 +875,6 @@ main.contact-page {
 }
 
 
-/* Numéros et textes */
-
-.contact-page .contact-store-number {
-    display: block;
-
-    margin-bottom: 17px;
-
-    color: var(--contact-gold);
-
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
 .contact-page .contact-store-card h3 {
     margin: 0 0 10px;
 
@@ -877,6 +882,7 @@ main.contact-page {
 
     font-size: 16px;
     font-weight: 600;
+    text-align: left;
 }
 
 .contact-page .contact-store-card p {
@@ -886,6 +892,27 @@ main.contact-page {
 
     font-size: 12px;
     line-height: 1.8;
+    text-align: left;
+}
+
+.contact-page .contact-store-card .contact-store-phone {
+    margin-top: 12px;
+}
+
+.contact-page .contact-store-phone a {
+    color: var(--contact-navy);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgba(194, 162, 105, .6);
+    text-underline-offset: 3px;
+    transition: color .2s ease, text-decoration-color .2s ease;
+}
+
+.contact-page .contact-store-phone a:hover,
+.contact-page .contact-store-phone a:focus-visible {
+    color: #a17d3d;
+    text-decoration-color: currentColor;
 }
 
 

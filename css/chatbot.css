@@ -1,0 +1,225 @@
+.diam-chatbot {
+    --chat-ink: #14324b;
+    --chat-blue: #0c466d;
+    --chat-gold: #d3a34d;
+    color: var(--chat-ink);
+    font-family: inherit;
+    position: fixed;
+    right: max(18px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    z-index: 1200;
+}
+
+.diam-chatbot button,
+.diam-chatbot input {
+    font: inherit;
+}
+
+.diam-chatbot__toggle {
+    align-items: center;
+    background: var(--chat-blue);
+    border: 0;
+    border-radius: 999px;
+    box-shadow: 0 8px 26px rgba(10, 35, 57, .25);
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    font-size: 15px;
+    font-weight: 700;
+    gap: 10px;
+    min-height: 54px;
+    padding: 10px 19px;
+}
+
+.diam-chatbot__toggle svg {
+    height: 23px;
+    width: 23px;
+}
+
+.diam-chatbot button:focus-visible,
+.diam-chatbot a:focus-visible,
+.diam-chatbot input:focus-visible {
+    outline: 3px solid var(--chat-gold);
+    outline-offset: 3px;
+}
+
+.diam-chatbot__panel {
+    background: #fff;
+    border: 1px solid #dce5eb;
+    border-radius: 18px;
+    bottom: calc(max(18px, env(safe-area-inset-bottom)) + 66px);
+    box-shadow: 0 14px 44px rgba(10, 35, 57, .24);
+    display: flex;
+    flex-direction: column;
+    height: min(560px, calc(100vh - 100px));
+    height: min(560px, calc(100dvh - 100px));
+    overflow: hidden;
+    position: fixed;
+    right: max(18px, env(safe-area-inset-right));
+    width: min(380px, calc(100% - 36px));
+}
+
+.diam-chatbot__panel[hidden],
+.diam-chatbot__quick[hidden] {
+    display: none;
+}
+
+.diam-chatbot__header {
+    align-items: center;
+    background: var(--chat-blue);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 18px;
+}
+
+.diam-chatbot__header div {
+    display: grid;
+    gap: 3px;
+}
+
+.diam-chatbot__header strong {
+    font-size: 16px;
+}
+
+.diam-chatbot__header span {
+    color: #e0eaf0;
+    font-size: 12px;
+}
+
+.diam-chatbot__close {
+    background: transparent;
+    border: 0;
+    color: #fff;
+    cursor: pointer;
+    font-size: 27px;
+    line-height: 1;
+    padding: 3px 6px;
+}
+
+.diam-chatbot__messages {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 11px;
+    overflow-y: auto;
+    padding: 16px;
+}
+
+.diam-chatbot__message {
+    align-self: flex-start;
+    background: #f0f4f7;
+    border-radius: 13px 13px 13px 3px;
+    font-size: 14px;
+    line-height: 1.5;
+    max-width: 90%;
+    padding: 10px 12px;
+}
+
+.diam-chatbot__message p {
+    margin: 0;
+}
+
+.diam-chatbot__message--user {
+    align-self: flex-end;
+    background: #e6f1f8;
+    border-radius: 13px 13px 3px 13px;
+}
+
+.diam-chatbot__action {
+    color: var(--chat-blue);
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 8px;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.diam-chatbot__quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 0 14px 12px;
+}
+
+.diam-chatbot__quick button {
+    background: #fff;
+    border: 1px solid #b8cbd8;
+    border-radius: 999px;
+    color: var(--chat-blue);
+    cursor: pointer;
+    font-size: 12px;
+    padding: 7px 10px;
+}
+
+.diam-chatbot__form {
+    border-top: 1px solid #e1e8ed;
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+}
+
+.diam-chatbot__form input {
+    border: 1px solid #cbd7df;
+    border-radius: 10px;
+    color: var(--chat-ink);
+    min-width: 0;
+    padding: 10px 11px;
+    width: 100%;
+}
+
+.diam-chatbot__form button {
+    background: var(--chat-blue);
+    border: 0;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 0 13px;
+}
+
+.diam-chatbot__whatsapp {
+    color: #116640;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 0 16px 9px;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.diam-chatbot__privacy {
+    color: #586a77;
+    font-size: 11px;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0 14px 12px;
+    text-align: center;
+}
+
+.diam-chatbot__sr-only {
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+@media (max-width: 480px) {
+    .diam-chatbot {
+        bottom: max(12px, env(safe-area-inset-bottom));
+        right: max(12px, env(safe-area-inset-right));
+    }
+
+    .diam-chatbot__panel {
+        height: min(560px, calc(100vh - 88px));
+        height: min(560px, calc(100dvh - 88px));
+        bottom: calc(max(12px, env(safe-area-inset-bottom)) + 66px);
+        right: max(12px, env(safe-area-inset-right));
+        width: calc(100% - 24px);
+    }
+}

@@ -698,3 +698,92 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* Disposition finale : identité et coordonnées avec réseaux sociaux */
+.footer-diam {
+    padding: 64px 5% 24px;
+}
+
+.footer-diam-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+}
+
+.footer-diam-grid > .footer-diam-card,
+.footer-diam-brand {
+    grid-column: auto;
+    grid-row: auto;
+    min-height: 0;
+    padding: 30px 26px;
+}
+
+.footer-diam-brand {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-diam-card h3 {
+    font-size: 19px;
+    margin-bottom: 22px;
+}
+
+.footer-diam-info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-diam-info-item a[href^="mailto:"] {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.footer-diam-social {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(220, 235, 255, 0.16);
+}
+
+@media (max-width: 1100px) {
+    .footer-diam-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-diam-brand {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 575px) {
+    .footer-diam {
+        padding: 44px 18px 22px;
+    }
+
+    .footer-diam::before {
+        left: 0;
+        width: 100%;
+    }
+
+    .footer-diam-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .footer-diam-grid > .footer-diam-card,
+    .footer-diam-brand {
+        grid-column: 1;
+        padding: 26px 22px;
+    }
+
+    .footer-diam-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-diam-button {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
