@@ -172,10 +172,31 @@ p{
 .nouveauter p{
     color: #333;
     text-align: left;
+    margin-left: 0;
+    margin-right: 0;
 }
 .nouveauter h3{
     color: #3E63AB;
     text-align: left;
+}
+.nouveauter .moscot-copy h2,
+.nouveauter .moscot-copy h3,
+.nouveauter .moscot-copy p{
+    text-align: left;
+}
+.nouveauter .moscot{
+    display: flex;
+    justify-content: flex-end;
+}
+.nouveauter .moscot figure{
+    width: 85%;
+    max-width: 460px;
+    margin: 0;
+}
+.nouveauter .moscot .imagecell{
+    display: block;
+    width: 100%;
+    height: auto;
 }
 .blokbleu{
     background-color: #2c3242;
